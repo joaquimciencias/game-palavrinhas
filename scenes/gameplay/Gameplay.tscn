@@ -1,0 +1,317 @@
+[gd_scene format=3 uid="uid://dphhyeh3npprx"]
+
+[ext_resource type="Script" uid="uid://drc4x375cwux6" path="res://scripts/gameplay/GameplayController.gd" id="1_script"]
+[ext_resource type="FontFile" uid="uid://b4q7ogs5mu4ja" path="res://assets/fonts/font_bold.ttf" id="2_font_bold"]
+[ext_resource type="Texture2D" uid="uid://cp75qb2rqdf0l" path="res://assets/images/ui/back.svg" id="4_back"]
+[ext_resource type="Texture2D" uid="uid://cqjb2gqvhy484" path="res://assets/images/ui/speaker.svg" id="5_speaker"]
+[ext_resource type="PackedScene" path="res://scenes/components/QuadrantCard.tscn" id="6_card"]
+[ext_resource type="PackedScene" path="res://scenes/reward/RewardModal.tscn" id="7_reward"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_progress_bg"]
+bg_color = Color(0.85, 0.9, 0.95, 1)
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_right = 6
+corner_radius_bottom_left = 6
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_progress_fill"]
+bg_color = Color(0.203922, 0.596078, 0.858824, 1)
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_right = 6
+corner_radius_bottom_left = 6
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_inst_btn"]
+bg_color = Color(0.203922, 0.596078, 0.858824, 1)
+corner_radius_top_left = 14
+corner_radius_top_right = 14
+corner_radius_bottom_right = 14
+corner_radius_bottom_left = 14
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_mute_btn"]
+bg_color = Color(0.35, 0.45, 0.55, 1)
+corner_radius_top_left = 25
+corner_radius_top_right = 25
+corner_radius_bottom_right = 25
+corner_radius_bottom_left = 25
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_central_card"]
+bg_color = Color(1, 1, 1, 0.96)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.105882, 0.309804, 0.447059, 0.35)
+corner_radius_top_left = 24
+corner_radius_top_right = 24
+corner_radius_bottom_right = 24
+corner_radius_bottom_left = 24
+shadow_color = Color(0, 0, 0, 0.14)
+shadow_size = 14
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_speaker_circle"]
+bg_color = Color(0.203922, 0.596078, 0.858824, 1)
+corner_radius_top_left = 26
+corner_radius_top_right = 26
+corner_radius_bottom_right = 26
+corner_radius_bottom_left = 26
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_confirm_panel"]
+bg_color = Color(1, 1, 1, 0.98)
+corner_radius_top_left = 20
+corner_radius_top_right = 20
+corner_radius_bottom_right = 20
+corner_radius_bottom_left = 20
+shadow_color = Color(0, 0, 0, 0.2)
+shadow_size = 12
+
+[node name="Gameplay" type="Control" unique_id=279164515]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_script")
+
+[node name="Header" type="HBoxContainer" parent="." unique_id=925056531]
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_left = 20.0
+offset_top = 10.0
+offset_right = -20.0
+offset_bottom = 75.0
+grow_horizontal = 2
+theme_override_constants/separation = 16
+
+[node name="BackBtn" type="Button" parent="Header" unique_id=1914656801]
+custom_minimum_size = Vector2(55, 55)
+layout_mode = 2
+icon = ExtResource("4_back")
+flat = true
+expand_icon = true
+
+[node name="CenterHBox" type="VBoxContainer" parent="Header" unique_id=984070244]
+layout_mode = 2
+size_flags_horizontal = 3
+alignment = 1
+
+[node name="ProgressLabel" type="Label" parent="Header/CenterHBox" unique_id=72439407]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_font_bold")
+theme_override_font_sizes/font_size = 20
+text = "QUESTÃO 1 DE 10"
+horizontal_alignment = 1
+
+[node name="ProgressBar" type="ProgressBar" parent="Header/CenterHBox" unique_id=37402556]
+custom_minimum_size = Vector2(300, 10)
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_styles/background = SubResource("StyleBoxFlat_progress_bg")
+theme_override_styles/fill = SubResource("StyleBoxFlat_progress_fill")
+max_value = 10.0
+value = 1.0
+show_percentage = false
+
+[node name="InstructionBtn" type="Button" parent="Header" unique_id=1445110975]
+custom_minimum_size = Vector2(130, 50)
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("2_font_bold")
+theme_override_font_sizes/font_size = 18
+theme_override_styles/normal = SubResource("StyleBoxFlat_inst_btn")
+text = "OUVIR"
+icon = ExtResource("5_speaker")
+expand_icon = true
+
+[node name="MuteBtn" type="Button" parent="Header" unique_id=843806462]
+custom_minimum_size = Vector2(50, 50)
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxFlat_mute_btn")
+icon = ExtResource("5_speaker")
+icon_alignment = 1
+expand_icon = true
+
+[node name="GameArea" type="Control" parent="." unique_id=115998360]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = 80.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="QuadrantsContainer" type="Control" parent="GameArea"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Quadrant0" parent="GameArea/QuadrantsContainer" instance=ExtResource("6_card")]
+layout_mode = 1
+
+[node name="Quadrant1" parent="GameArea/QuadrantsContainer" instance=ExtResource("6_card")]
+layout_mode = 1
+
+[node name="Quadrant2" parent="GameArea/QuadrantsContainer" instance=ExtResource("6_card")]
+layout_mode = 1
+
+[node name="Quadrant3" parent="GameArea/QuadrantsContainer" instance=ExtResource("6_card")]
+layout_mode = 1
+
+[node name="CentralCard" type="PanelContainer" parent="GameArea" unique_id=1352179122]
+custom_minimum_size = Vector2(340, 95)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -170.0
+offset_top = -47.5
+offset_right = 170.0
+offset_bottom = 47.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_central_card")
+
+[node name="HBox" type="HBoxContainer" parent="GameArea/CentralCard" unique_id=1384782764]
+layout_mode = 2
+theme_override_constants/separation = 16
+alignment = 1
+
+[node name="WordLabel" type="Label" parent="GameArea/CentralCard/HBox" unique_id=374215223]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(0.105882, 0.309804, 0.447059, 1)
+theme_override_fonts/font = ExtResource("2_font_bold")
+theme_override_font_sizes/font_size = 44
+text = "PALAVRA"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="SpeakerBtn" type="Button" parent="GameArea/CentralCard/HBox" unique_id=1924974780]
+custom_minimum_size = Vector2(52, 52)
+layout_mode = 2
+size_flags_vertical = 4
+theme_override_styles/normal = SubResource("StyleBoxFlat_speaker_circle")
+icon = ExtResource("5_speaker")
+icon_alignment = 1
+expand_icon = true
+
+[node name="MarginRight" type="Control" parent="GameArea/CentralCard/HBox" unique_id=1428055425]
+custom_minimum_size = Vector2(4, 0)
+layout_mode = 2
+
+[node name="ModeBArea" type="VBoxContainer" parent="GameArea" unique_id=1415644604]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 30
+alignment = 1
+
+[node name="ImageCard" type="PanelContainer" parent="GameArea/ModeBArea" unique_id=756109022]
+custom_minimum_size = Vector2(280, 280)
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_styles/panel = SubResource("StyleBoxFlat_central_card")
+
+[node name="TextureRect" type="TextureRect" parent="GameArea/ModeBArea/ImageCard" unique_id=1710727756]
+custom_minimum_size = Vector2(220, 220)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+expand_mode = 1
+stretch_mode = 5
+
+[node name="SpeakerBtn" type="Button" parent="GameArea/ModeBArea/ImageCard" unique_id=174700048]
+custom_minimum_size = Vector2(54, 54)
+layout_mode = 2
+size_flags_horizontal = 8
+size_flags_vertical = 8
+theme_override_styles/normal = SubResource("StyleBoxFlat_speaker_circle")
+icon = ExtResource("5_speaker")
+icon_alignment = 1
+expand_icon = true
+
+[node name="WordButtonsGrid" type="HBoxContainer" parent="GameArea/ModeBArea" unique_id=761515420]
+layout_mode = 2
+theme_override_constants/separation = 20
+alignment = 1
+
+[node name="ConfirmModal" type="Control" parent="." unique_id=1682726260]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="DimOverlay" type="ColorRect" parent="ConfirmModal" unique_id=567831466]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.5)
+
+[node name="Panel" type="PanelContainer" parent="ConfirmModal" unique_id=995690852]
+custom_minimum_size = Vector2(380, 200)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -190.0
+offset_top = -100.0
+offset_right = 190.0
+offset_bottom = 100.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_confirm_panel")
+
+[node name="VBox" type="VBoxContainer" parent="ConfirmModal/Panel" unique_id=36316948]
+layout_mode = 2
+theme_override_constants/separation = 20
+alignment = 1
+
+[node name="Msg" type="Label" parent="ConfirmModal/Panel/VBox" unique_id=501941055]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.105882, 0.309804, 0.447059, 1)
+theme_override_fonts/font = ExtResource("2_font_bold")
+theme_override_font_sizes/font_size = 22
+text = "Deseja voltar ao menu?"
+horizontal_alignment = 1
+
+[node name="ButtonsRow" type="HBoxContainer" parent="ConfirmModal/Panel/VBox" unique_id=1476842895]
+layout_mode = 2
+theme_override_constants/separation = 20
+alignment = 1
+
+[node name="YesBtn" type="Button" parent="ConfirmModal/Panel/VBox/ButtonsRow" unique_id=120981136]
+custom_minimum_size = Vector2(120, 50)
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_font_bold")
+theme_override_font_sizes/font_size = 18
+text = "SIM"
+
+[node name="NoBtn" type="Button" parent="ConfirmModal/Panel/VBox/ButtonsRow" unique_id=1243949439]
+custom_minimum_size = Vector2(120, 50)
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_font_bold")
+theme_override_font_sizes/font_size = 18
+text = "NÃO"
+
+[node name="RewardModal" parent="." unique_id=1870358142 instance=ExtResource("7_reward")]
+visible = false
+layout_mode = 1

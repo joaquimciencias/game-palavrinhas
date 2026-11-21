@@ -1,0 +1,12 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scenes/components/AccessibleButton.gd" id="1_script"]
+
+[node name="AccessibleButton" type="Button"]
+custom_minimum_size = Vector2(200, 70)
+offset_right = 200.0
+offset_bottom = 70.0
+focus_mode = 2
+theme_override_font_sizes/font_size = 28
+text = "BOTAO"
+script = ExtResource("1_script")

@@ -1,0 +1,381 @@
+{
+  "version": "1.0",
+  "name": "Associação de Palavras e Imagens - TEA AEE",
+  "categories": [
+    {
+      "id": "animais",
+      "name": "Animais",
+      "items": [
+        {
+          "id": "item_gato",
+          "word": "GATO",
+          "category": "Animais",
+          "image_path": "res://assets/images/items/gato.svg",
+          "audio_path": "res://assets/audio/words/gato.wav",
+          "distractor_ids_level_1": ["item_bola", "item_carro", "item_banana"],
+          "distractor_ids_level_2": ["item_cao", "item_coelho", "item_leao"],
+          "distractor_ids_level_3": ["item_pato", "item_galo", "item_sapato"],
+          "distractor_words_level_1": ["BOLA", "CARRO", "BANANA"],
+          "distractor_words_level_2": ["CÃO", "COELHO", "LEÃO"],
+          "distractor_words_level_3": ["GALO", "PATO", "GOTO"]
+        },
+        {
+          "id": "item_cao",
+          "word": "CÃO",
+          "category": "Animais",
+          "image_path": "res://assets/images/items/cao.svg",
+          "audio_path": "res://assets/audio/words/cao.wav",
+          "distractor_ids_level_1": ["item_maca", "item_livro", "item_casa"],
+          "distractor_ids_level_2": ["item_gato", "item_coelho", "item_leao"],
+          "distractor_ids_level_3": ["item_carro", "item_casa", "item_pato"],
+          "distractor_words_level_1": ["MAÇÃ", "LIVRO", "CASA"],
+          "distractor_words_level_2": ["GATO", "COELHO", "LEÃO"],
+          "distractor_words_level_3": ["CHÃO", "PÃO", "NÃO"]
+        },
+        {
+          "id": "item_coelho",
+          "word": "COELHO",
+          "category": "Animais",
+          "image_path": "res://assets/images/items/coelho.svg",
+          "audio_path": "res://assets/audio/words/coelho.wav",
+          "distractor_ids_level_1": ["item_lapis", "item_bola", "item_fita"],
+          "distractor_ids_level_2": ["item_gato", "item_cao", "item_leao"],
+          "distractor_ids_level_3": ["item_peixe", "item_polvo", "item_galo"],
+          "distractor_words_level_1": ["LÁPIS", "BOLA", "FITA"],
+          "distractor_words_level_2": ["GATO", "CÃO", "LEÃO"],
+          "distractor_words_level_3": ["JOELHO", "ORELHA", "CONCHA"]
+        },
+        {
+          "id": "item_leao",
+          "word": "LEÃO",
+          "category": "Animais",
+          "image_path": "res://assets/images/items/leao.svg",
+          "audio_path": "res://assets/audio/words/leao.wav",
+          "distractor_ids_level_1": ["item_janela", "item_carro", "item_bolo"],
+          "distractor_ids_level_2": ["item_gato", "item_cao", "item_coelho"],
+          "distractor_ids_level_3": ["item_livro", "item_lapis", "item_peixe"],
+          "distractor_words_level_1": ["JANELA", "CARRO", "BOLO"],
+          "distractor_words_level_2": ["GATO", "CÃO", "COELHO"],
+          "distractor_words_level_3": ["LIMÃO", "AVIÃO", "BALÃO"]
+        },
+        {
+          "id": "item_peixe",
+          "word": "PEIXE",
+          "category": "Animais",
+          "image_path": "res://assets/images/items/peixe.svg",
+          "audio_path": "res://assets/audio/words/peixe.wav",
+          "distractor_ids_level_1": ["item_casa", "item_bota", "item_maca"],
+          "distractor_ids_level_2": ["item_polvo", "item_cisne", "item_pato"],
+          "distractor_ids_level_3": ["item_pato", "item_galo", "item_flor"],
+          "distractor_words_level_1": ["CASA", "BOTA", "MAÇÃ"],
+          "distractor_words_level_2": ["POLVO", "CISNE", "PATO"],
+          "distractor_words_level_3": ["FEIXE", "PESTE", "QUEIJO"]
+        },
+        {
+          "id": "item_polvo",
+          "word": "POLVO",
+          "category": "Animais",
+          "image_path": "res://assets/images/items/polvo.svg",
+          "audio_path": "res://assets/audio/words/polvo.wav",
+          "distractor_ids_level_1": ["item_fita", "item_tunel", "item_boneca"],
+          "distractor_ids_level_2": ["item_peixe", "item_cisne", "item_pato"],
+          "distractor_ids_level_3": ["item_pato", "item_peixe", "item_bola"],
+          "distractor_words_level_1": ["FITA", "TÚNEL", "BONECA"],
+          "distractor_words_level_2": ["PEIXE", "CISNE", "PATO"],
+          "distractor_words_level_3": ["POVO", "POMBO", "POLPA"]
+        },
+        {
+          "id": "item_cisne",
+          "word": "CISNE",
+          "category": "Animais",
+          "image_path": "res://assets/images/items/cisne.svg",
+          "audio_path": "res://assets/audio/words/cisne.wav",
+          "distractor_ids_level_1": ["item_lapis", "item_carro", "item_bolo"],
+          "distractor_ids_level_2": ["item_pato", "item_peixe", "item_polvo"],
+          "distractor_ids_level_3": ["item_pato", "item_galo", "item_casa"],
+          "distractor_words_level_1": ["LÁPIS", "CARRO", "BOLO"],
+          "distractor_words_level_2": ["PATO", "PEIXE", "POLVO"],
+          "distractor_words_level_3": ["CINE", "SINO", "CINTO"]
+        },
+        {
+          "id": "item_gafanhoto",
+          "word": "GAFANHOTO",
+          "category": "Animais",
+          "image_path": "res://assets/images/items/gafanhoto.svg",
+          "audio_path": "res://assets/audio/words/gafanhoto.wav",
+          "distractor_ids_level_1": ["item_calcinha", "item_fita", "item_janela"],
+          "distractor_ids_level_2": ["item_gato", "item_peixe", "item_coelho"],
+          "distractor_ids_level_3": ["item_gato", "item_galo", "item_flor"],
+          "distractor_words_level_1": ["FITA", "JANELA", "ROUPA"],
+          "distractor_words_level_2": ["GATO", "PEIXE", "COELHO"],
+          "distractor_words_level_3": ["GAROTO", "GRAVETO", "GAFANHOTE"]
+        }
+      ]
+    },
+    {
+      "id": "objetos",
+      "name": "Objetos",
+      "items": [
+        {
+          "id": "item_bola",
+          "word": "BOLA",
+          "category": "Objetos",
+          "image_path": "res://assets/images/items/bola.svg",
+          "audio_path": "res://assets/audio/words/bola.wav",
+          "distractor_ids_level_1": ["item_gato", "item_banana", "item_peixe"],
+          "distractor_ids_level_2": ["item_boneca", "item_bota", "item_bolo"],
+          "distractor_ids_level_3": ["item_bolo", "item_bota", "item_boneca"],
+          "distractor_words_level_1": ["GATO", "BANANA", "PEIXE"],
+          "distractor_words_level_2": ["BONECA", "BOTA", "LÁPIS"],
+          "distractor_words_level_3": ["BOLO", "BALA", "BOTA"]
+        },
+        {
+          "id": "item_bolo",
+          "word": "BOLO",
+          "category": "Objetos",
+          "image_path": "res://assets/images/items/bolo.svg",
+          "audio_path": "res://assets/audio/words/bolo.wav",
+          "distractor_ids_level_1": ["item_leao", "item_carro", "item_sapato"],
+          "distractor_ids_level_2": ["item_banana", "item_maca", "item_fita"],
+          "distractor_ids_level_3": ["item_bola", "item_bota", "item_boneca"],
+          "distractor_words_level_1": ["LEÃO", "CARRO", "SAPATO"],
+          "distractor_words_level_2": ["BANANA", "MAÇÃ", "PÃO"],
+          "distractor_words_level_3": ["BOLA", "BOTA", "BOLO"]
+        },
+        {
+          "id": "item_boneca",
+          "word": "BONECA",
+          "category": "Objetos",
+          "image_path": "res://assets/images/items/boneca.svg",
+          "audio_path": "res://assets/audio/words/boneca.wav",
+          "distractor_ids_level_1": ["item_cisne", "item_casa", "item_tunel"],
+          "distractor_ids_level_2": ["item_bola", "item_lapis", "item_livro"],
+          "distractor_ids_level_3": ["item_bota", "item_bola", "item_bolo"],
+          "distractor_words_level_1": ["CISNE", "CASA", "TÚNEL"],
+          "distractor_words_level_2": ["BOLA", "LÁPIS", "LIVRO"],
+          "distractor_words_level_3": ["SONECA", "BOCETA", "PETECA"]
+        },
+        {
+          "id": "item_bota",
+          "word": "BOTA",
+          "category": "Objetos",
+          "image_path": "res://assets/images/items/bota.svg",
+          "audio_path": "res://assets/audio/words/bota.wav",
+          "distractor_ids_level_1": ["item_estrela", "item_cao", "item_maca"],
+          "distractor_ids_level_2": ["item_sapato", "item_roupa", "item_calcinha"],
+          "distractor_ids_level_3": ["item_bola", "item_bolo", "item_boneca"],
+          "distractor_words_level_1": ["ESTRELA", "CÃO", "MAÇÃ"],
+          "distractor_words_level_2": ["SAPATO", "ROUPA", "CALCINHA"],
+          "distractor_words_level_3": ["BOTA", "BOLA", "BOLO"]
+        },
+        {
+          "id": "item_carro",
+          "word": "CARRO",
+          "category": "Objetos",
+          "image_path": "res://assets/images/items/carro.svg",
+          "audio_path": "res://assets/audio/words/carro.wav",
+          "distractor_ids_level_1": ["item_gato", "item_flor", "item_banana"],
+          "distractor_ids_level_2": ["item_bola", "item_lapis", "item_sapato"],
+          "distractor_ids_level_3": ["item_casa", "item_cao", "item_calcinha"],
+          "distractor_words_level_1": ["GATO", "FLOR", "BANANA"],
+          "distractor_words_level_2": ["BICICLETA", "ÔNIBUS", "TREM"],
+          "distractor_words_level_3": ["JARRO", "BARRO", "CORRO"]
+        },
+        {
+          "id": "item_fita",
+          "word": "FITA",
+          "category": "Objetos",
+          "image_path": "res://assets/images/items/fita.svg",
+          "audio_path": "res://assets/audio/words/fita.wav",
+          "distractor_ids_level_1": ["item_leao", "item_maca", "item_gafanhoto"],
+          "distractor_ids_level_2": ["item_lapis", "item_livro", "item_bola"],
+          "distractor_ids_level_3": ["item_flor", "item_bota", "item_janela"],
+          "distractor_words_level_1": ["LEÃO", "MAÇÃ", "GAFANHOTO"],
+          "distractor_words_level_2": ["LÁPIS", "TESOURA", "PAPEL"],
+          "distractor_words_level_3": ["FITA", "BOTA", "LATA"]
+        },
+        {
+          "id": "item_janela",
+          "word": "JANELA",
+          "category": "Objetos",
+          "image_path": "res://assets/images/items/janela.svg",
+          "audio_path": "res://assets/audio/words/janela.wav",
+          "distractor_ids_level_1": ["item_polvo", "item_peixe", "item_banana"],
+          "distractor_ids_level_2": ["item_casa", "item_tunel", "item_fita"],
+          "distractor_ids_level_3": ["item_gafanhoto", "item_boneca", "item_estrela"],
+          "distractor_words_level_1": ["POLVO", "PEIXE", "BANANA"],
+          "distractor_words_level_2": ["PORTA", "CASA", "PAREDE"],
+          "distractor_words_level_3": ["PANELA", "CANELA", "FLANELA"]
+        },
+        {
+          "id": "item_calcinha",
+          "word": "CALCINHA",
+          "category": "Objetos",
+          "image_path": "res://assets/images/items/calcinha.svg",
+          "audio_path": "res://assets/audio/words/calcinha.wav",
+          "distractor_ids_level_1": ["item_gafanhoto", "item_fita", "item_janela"],
+          "distractor_ids_level_2": ["item_roupa", "item_sapato", "item_bota"],
+          "distractor_ids_level_3": ["item_casa", "item_carro", "item_boneca"],
+          "distractor_words_level_1": ["GAFANHOTO", "FITA", "JANELA"],
+          "distractor_words_level_2": ["ROUPA", "MEIA", "SAPATO"],
+          "distractor_words_level_3": ["CASINHA", "LATA", "CAMISA"]
+        },
+        {
+          "id": "item_roupa",
+          "word": "ROUPA",
+          "category": "Objetos",
+          "image_path": "res://assets/images/items/roupa.svg",
+          "audio_path": "res://assets/audio/words/roupa.wav",
+          "distractor_ids_level_1": ["item_coelho", "item_maca", "item_estrela"],
+          "distractor_ids_level_2": ["item_calcinha", "item_sapato", "item_bota"],
+          "distractor_ids_level_3": ["item_bota", "item_bola", "item_bolo"],
+          "distractor_words_level_1": ["COELHO", "MAÇÃ", "ESTRELA"],
+          "distractor_words_level_2": ["CALÇA", "SAPATO", "CAMISA"],
+          "distractor_words_level_3": ["SOPA", "COPA", "ROUBO"]
+        },
+        {
+          "id": "item_lapis",
+          "word": "LÁPIS",
+          "category": "Objetos",
+          "image_path": "res://assets/images/items/lapis.svg",
+          "audio_path": "res://assets/audio/words/lapis.wav",
+          "distractor_ids_level_1": ["item_gato", "item_peixe", "item_maca"],
+          "distractor_ids_level_2": ["item_livro", "item_fita", "item_boneca"],
+          "distractor_ids_level_3": ["item_leao", "item_livro", "item_bola"],
+          "distractor_words_level_1": ["GATO", "PEIXE", "MAÇÃ"],
+          "distractor_words_level_2": ["LIVRO", "CANETA", "BORRACHA"],
+          "distractor_words_level_3": ["LÁPIS", "LÁBIO", "LATO"]
+        },
+        {
+          "id": "item_livro",
+          "word": "LIVRO",
+          "category": "Objetos",
+          "image_path": "res://assets/images/items/livro.svg",
+          "audio_path": "res://assets/audio/words/livro.wav",
+          "distractor_ids_level_1": ["item_cao", "item_carro", "item_flor"],
+          "distractor_ids_level_2": ["item_lapis", "item_fita", "item_boneca"],
+          "distractor_ids_level_3": ["item_lapis", "item_leao", "item_bota"],
+          "distractor_words_level_1": ["CÃO", "CARRO", "FLOR"],
+          "distractor_words_level_2": ["CADERNO", "LÁPIS", "REVISTA"],
+          "distractor_words_level_3": ["LIVRE", "LIMPO", "LITRO"]
+        },
+        {
+          "id": "item_sapato",
+          "word": "SAPATO",
+          "category": "Objetos",
+          "image_path": "res://assets/images/items/sapato.svg",
+          "audio_path": "res://assets/audio/words/sapato.wav",
+          "distractor_ids_level_1": ["item_leao", "item_banana", "item_polvo"],
+          "distractor_ids_level_2": ["item_bota", "item_roupa", "item_calcinha"],
+          "distractor_ids_level_3": ["item_gato", "item_pato", "item_bota"],
+          "distractor_words_level_1": ["LEÃO", "BANANA", "POLVO"],
+          "distractor_words_level_2": ["BOTA", "MEIA", "CHINELO"],
+          "distractor_words_level_3": ["PACATO", "BARATO", "SAPATO"]
+        }
+      ]
+    },
+    {
+      "id": "natureza_lugares",
+      "name": "Natureza e Lugares",
+      "items": [
+        {
+          "id": "item_casa",
+          "word": "CASA",
+          "category": "Natureza e Lugares",
+          "image_path": "res://assets/images/items/casa.svg",
+          "audio_path": "res://assets/audio/words/casa.wav",
+          "distractor_ids_level_1": ["item_banana", "item_bola", "item_gato"],
+          "distractor_ids_level_2": ["item_tunel", "item_oasis", "item_janela"],
+          "distractor_ids_level_3": ["item_carro", "item_cao", "item_calcinha"],
+          "distractor_words_level_1": ["BANANA", "BOLA", "GATO"],
+          "distractor_words_level_2": ["TÚNEL", "ESCOLA", "PARQUE"],
+          "distractor_words_level_3": ["CAÇA", "CAPA", "CAMA"]
+        },
+        {
+          "id": "item_tunel",
+          "word": "TÚNEL",
+          "category": "Natureza e Lugares",
+          "image_path": "res://assets/images/items/tunel.svg",
+          "audio_path": "res://assets/audio/words/tunel.wav",
+          "distractor_ids_level_1": ["item_maca", "item_peixe", "item_lapis"],
+          "distractor_ids_level_2": ["item_casa", "item_oasis", "item_carro"],
+          "distractor_ids_level_3": ["item_fita", "item_livro", "item_janela"],
+          "distractor_words_level_1": ["MAÇÃ", "PEIXE", "LÁPIS"],
+          "distractor_words_level_2": ["PONTE", "ESTRADA", "VIADUTO"],
+          "distractor_words_level_3": ["TONEL", "FUNIL", "PAINEL"]
+        },
+        {
+          "id": "item_oasis",
+          "word": "OÁSIS",
+          "category": "Natureza e Lugares",
+          "image_path": "res://assets/images/items/oasis.svg",
+          "audio_path": "res://assets/audio/words/oasis.wav",
+          "distractor_ids_level_1": ["item_polvo", "item_cisne", "item_bolo"],
+          "distractor_ids_level_2": ["item_casa", "item_tunel", "item_flor"],
+          "distractor_ids_level_3": ["item_peixe", "item_estrela", "item_calcinha"],
+          "distractor_words_level_1": ["POLVO", "CISNE", "BOLO"],
+          "distractor_words_level_2": ["PRAIA", "DESERTO", "LAGO"],
+          "distractor_words_level_3": ["QUASE", "OÁSIS", "ÁGUA"]
+        },
+        {
+          "id": "item_flor",
+          "word": "FLOR",
+          "category": "Natureza e Lugares",
+          "image_path": "res://assets/images/items/flor.svg",
+          "audio_path": "res://assets/audio/words/flor.wav",
+          "distractor_ids_level_1": ["item_carro", "item_sapato", "item_lapis"],
+          "distractor_ids_level_2": ["item_estrela", "item_oasis", "item_maca"],
+          "distractor_ids_level_3": ["item_fita", "item_bola", "item_bolo"],
+          "distractor_words_level_1": ["CARRO", "SAPATO", "LÁPIS"],
+          "distractor_words_level_2": ["ÁRVORE", "PLANTA", "FOLHA"],
+          "distractor_words_level_3": ["FLOR", "COR", "DOR"]
+        },
+        {
+          "id": "item_estrela",
+          "word": "ESTRELA",
+          "category": "Natureza e Lugares",
+          "image_path": "res://assets/images/items/estrela.svg",
+          "audio_path": "res://assets/audio/words/estrela.wav",
+          "distractor_ids_level_1": ["item_gato", "item_roupa", "item_banana"],
+          "distractor_ids_level_2": ["item_flor", "item_oasis", "item_casa"],
+          "distractor_ids_level_3": ["item_janela", "item_boneca", "item_bota"],
+          "distractor_words_level_1": ["GATO", "ROUPA", "BANANA"],
+          "distractor_words_level_2": ["SOL", "LUA", "NUVEM"],
+          "distractor_words_level_3": ["ESTREITO", "ESTRELA", "ESCOLAS"]
+        }
+      ]
+    },
+    {
+      "id": "alimentos",
+      "name": "Alimentos",
+      "items": [
+        {
+          "id": "item_banana",
+          "word": "BANANA",
+          "category": "Alimentos",
+          "image_path": "res://assets/images/items/banana.svg",
+          "audio_path": "res://assets/audio/words/banana.wav",
+          "distractor_ids_level_1": ["item_gato", "item_carro", "item_tunel"],
+          "distractor_ids_level_2": ["item_maca", "item_bolo", "item_peixe"],
+          "distractor_ids_level_3": ["item_bola", "item_boneca", "item_bota"],
+          "distractor_words_level_1": ["GATO", "CARRO", "TÚNEL"],
+          "distractor_words_level_2": ["MAÇÃ", "LARANJA", "UVA"],
+          "distractor_words_level_3": ["BACANA", "CABANA", "BANANA"]
+        },
+        {
+          "id": "item_maca",
+          "word": "MAÇÃ",
+          "category": "Alimentos",
+          "image_path": "res://assets/images/items/maca.svg",
+          "audio_path": "res://assets/audio/words/maca.wav",
+          "distractor_ids_level_1": ["item_casa", "item_livro", "item_cisne"],
+          "distractor_ids_level_2": ["item_banana", "item_bolo", "item_flor"],
+          "distractor_ids_level_3": ["item_fita", "item_janela", "item_roupa"],
+          "distractor_words_level_1": ["CASA", "LIVRO", "CISNE"],
+          "distractor_words_level_2": ["BANANA", "PERA", "MELANCIA"],
+          "distractor_words_level_3": ["MASSA", "MALA", "MACA"]
+        }
+      ]
+    }
+  ]
+}
