@@ -1,0 +1,246 @@
+[gd_scene load_steps=9 format=3]
+
+[ext_resource type="Script" path="res://scripts/gameplay/SurvivalController.gd" id="1_script"]
+[ext_resource type="Script" path="res://scripts/ui/PS3WavesBackground.gd" id="2_waves"]
+[ext_resource type="Script" path="res://scenes/components/SparkleFX.gd" id="3_sparkle"]
+[ext_resource type="FontFile" path="res://assets/fonts/font_bold.ttf" id="4_font"]
+[ext_resource type="Texture2D" path="res://assets/images/ui/back.svg" id="5_back"]
+[ext_resource type="Texture2D" path="res://assets/images/ui/icon_mic.svg" id="6_speaker"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_central"]
+bg_color = Color(1, 1, 1, 0.94)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(1, 1, 1, 0.9)
+corner_radius_top_left = 28
+corner_radius_top_right = 28
+corner_radius_bottom_right = 28
+corner_radius_bottom_left = 28
+shadow_color = Color(0.08, 0.28, 0.38, 0.12)
+shadow_size = 14
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_panel"]
+bg_color = Color(1, 1, 1, 0.97)
+corner_radius_top_left = 28
+corner_radius_top_right = 28
+corner_radius_bottom_right = 28
+corner_radius_bottom_left = 28
+shadow_color = Color(0.08, 0.28, 0.38, 0.18)
+shadow_size = 18
+
+[node name="Survival" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_script")
+
+[node name="PS3WavesBackground" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+script = ExtResource("2_waves")
+
+[node name="Header" type="VBoxContainer" parent="."]
+z_index = 30
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_left = 20.0
+offset_top = 10.0
+offset_right = -20.0
+offset_bottom = 110.0
+grow_horizontal = 2
+theme_override_constants/separation = 8
+
+[node name="TopRow" type="HBoxContainer" parent="Header"]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="BackBtn" type="Button" parent="Header/TopRow"]
+custom_minimum_size = Vector2(52, 52)
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxFlat_central")
+theme_override_styles/hover = SubResource("StyleBoxFlat_central")
+icon = ExtResource("5_back")
+icon_alignment = 1
+expand_icon = true
+
+[node name="CenterHBox" type="VBoxContainer" parent="Header/TopRow"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 2
+alignment = 1
+
+[node name="TimeLabel" type="Label" parent="Header/TopRow/CenterHBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.80, 0.25, 0.20, 1)
+theme_override_fonts/font = ExtResource("4_font")
+theme_override_font_sizes/font_size = 34
+text = "30s"
+horizontal_alignment = 1
+
+[node name="ScoreLabel" type="Label" parent="Header/TopRow/CenterHBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.106, 0.31, 0.447, 1)
+theme_override_fonts/font = ExtResource("4_font")
+theme_override_font_sizes/font_size = 22
+text = "ACERTOS: 0"
+horizontal_alignment = 1
+
+[node name="TimeBar" type="ProgressBar" parent="Header"]
+custom_minimum_size = Vector2(0, 18)
+layout_mode = 2
+max_value = 60.0
+value = 30.0
+show_percentage = false
+
+[node name="GameArea" type="Control" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = 115.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="QuadrantsContainer" type="Control" parent="GameArea"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="CentralCard" type="PanelContainer" parent="GameArea"]
+custom_minimum_size = Vector2(440, 120)
+layout_mode = 1
+mouse_filter = 0
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -220.0
+offset_top = -60.0
+offset_right = 220.0
+offset_bottom = 60.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_central")
+
+[node name="HBox" type="HBoxContainer" parent="GameArea/CentralCard"]
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/separation = 16
+alignment = 1
+
+[node name="WordLabel" type="Label" parent="GameArea/CentralCard/HBox"]
+layout_mode = 2
+mouse_filter = 2
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(0.105882, 0.309804, 0.447059, 1)
+theme_override_fonts/font = ExtResource("4_font")
+theme_override_font_sizes/font_size = 56
+text = "PALAVRA"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="SparkleFX" type="Control" parent="."]
+z_index = 100
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+script = ExtResource("3_sparkle")
+
+[node name="ResultOverlay" type="Control" parent="."]
+visible = false
+z_index = 200
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="DimOverlay" type="ColorRect" parent="ResultOverlay"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.831, 0.945, 0.976, 0.85)
+
+[node name="Panel" type="PanelContainer" parent="ResultOverlay"]
+custom_minimum_size = Vector2(520, 320)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -260.0
+offset_top = -160.0
+offset_right = 260.0
+offset_bottom = 160.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_panel")
+
+[node name="VBox" type="VBoxContainer" parent="ResultOverlay/Panel"]
+layout_mode = 2
+theme_override_constants/separation = 24
+alignment = 1
+
+[node name="Title" type="Label" parent="ResultOverlay/Panel/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.106, 0.31, 0.447, 1)
+theme_override_fonts/font = ExtResource("4_font")
+theme_override_font_sizes/font_size = 34
+text = "TEMPO ESGOTADO!"
+horizontal_alignment = 1
+
+[node name="Stats" type="Label" parent="ResultOverlay/Panel/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.106, 0.31, 0.447, 1)
+theme_override_fonts/font = ExtResource("4_font")
+theme_override_font_sizes/font_size = 24
+text = "Você acertou 0 palavra(s)!"
+horizontal_alignment = 1
+
+[node name="Buttons" type="HBoxContainer" parent="ResultOverlay/Panel/VBox"]
+layout_mode = 2
+theme_override_constants/separation = 20
+alignment = 1
+
+[node name="AgainBtn" type="Button" parent="ResultOverlay/Panel/VBox/Buttons"]
+custom_minimum_size = Vector2(180, 60)
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("4_font")
+theme_override_font_sizes/font_size = 22
+text = "JOGAR DE NOVO"
+
+[node name="MenuBtn" type="Button" parent="ResultOverlay/Panel/VBox/Buttons"]
+custom_minimum_size = Vector2(180, 60)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.106, 0.31, 0.447, 1)
+theme_override_fonts/font = ExtResource("4_font")
+theme_override_font_sizes/font_size = 22
+theme_override_styles/normal = SubResource("StyleBoxFlat_central")
+theme_override_styles/hover = SubResource("StyleBoxFlat_central")
+text = "MENU"

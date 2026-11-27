@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 380">
+  <defs>
+    <filter id="koalaShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="8" stdDeviation="6" flood-color="#1B4F72" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+
+  <g filter="url(#koalaShadow)">
+    <!-- Bloco de Letra 'A' de Madeira/Pastel (à esquerda) -->
+    <g transform="translate(45, 230)">
+      <!-- Face frontal do bloco -->
+      <rect x="0" y="0" width="100" height="100" rx="14" fill="#E0F2FE" stroke="#60A5FA" stroke-width="5"/>
+      <!-- Sombra interna do bloco -->
+      <rect x="8" y="8" width="84" height="84" rx="8" fill="#F0F9FF" opacity="0.6"/>
+      <!-- Letra 'A' volumosa -->
+      <text x="50" y="75" font-family="sans-serif" font-weight="900" font-size="68" fill="#3B82F6" stroke="#1D4ED8" stroke-width="3" text-anchor="middle">A</text>
+    </g>
+
+    <!-- Corpo do Coala -->
+    <!-- Patinha direita traseira -->
+    <ellipse cx="235" cy="295" rx="32" ry="24" fill="#D1D5DB" stroke="#9CA3AF" stroke-width="4" transform="rotate(-15 235 295)"/>
+    <ellipse cx="238" cy="295" rx="20" ry="14" fill="#F3F4F6"/>
+
+    <!-- Tronco do Coala -->
+    <ellipse cx="185" cy="245" rx="55" ry="62" fill="#E5E7EB" stroke="#9CA3AF" stroke-width="4"/>
+    <ellipse cx="180" cy="250" rx="36" ry="42" fill="#FFFFFF"/>
+
+    <!-- Braço esquerdo do Coala apoiado sobre o bloco A -->
+    <g transform="translate(100, 215) rotate(10)">
+      <path d="M 10 -15 C 25 -15 35 15 25 45 C 20 60 -5 60 -10 40 C -15 20 -5 -15 10 -15 Z" fill="#E5E7EB" stroke="#9CA3AF" stroke-width="4"/>
+      <!-- Dedinhos da pata -->
+      <circle cx="0" cy="45" r="7" fill="#E5E7EB"/>
+      <circle cx="12" cy="48" r="7" fill="#E5E7EB"/>
+      <circle cx="22" cy="44" r="7" fill="#E5E7EB"/>
+    </g>
+
+    <!-- Cabeça do Coala -->
+    <g transform="translate(180, 135)">
+      <!-- Orelha Esquerda Gigante e Fofa -->
+      <circle cx="-65" cy="-35" r="44" fill="#E5E7EB" stroke="#9CA3AF" stroke-width="4.5"/>
+      <circle cx="-65" cy="-35" r="28" fill="#FCE7F3"/>
+      <!-- Pelinhos macios da orelha -->
+      <path d="M -80 -60 Q -95 -35 -85 -10" fill="none" stroke="#D1D5DB" stroke-width="4" stroke-linecap="round"/>
+
+      <!-- Orelha Direita Gigante e Fofa -->
+      <circle cx="65" cy="-35" r="44" fill="#E5E7EB" stroke="#9CA3AF" stroke-width="4.5"/>
+      <circle cx="65" cy="-35" r="28" fill="#FCE7F3"/>
+      <path d="M 80 -60 Q 95 -35 85 -10" fill="none" stroke="#D1D5DB" stroke-width="4" stroke-linecap="round"/>
+
+      <!-- Rosto -->
+      <ellipse cx="0" cy="0" rx="68" ry="58" fill="#E5E7EB" stroke="#9CA3AF" stroke-width="4.5"/>
+      <!-- Bochechas fofas -->
+      <ellipse cx="-44" cy="18" rx="14" ry="9" fill="#F472B6" opacity="0.45"/>
+      <ellipse cx="44" cy="18" rx="14" ry="9" fill="#F472B6" opacity="0.45"/>
+
+      <!-- Olho Esquerdo (Grande, dócil com brilho) -->
+      <ellipse cx="-28" cy="-5" rx="9" ry="11" fill="#1F2937"/>
+      <circle cx="-25" cy="-9" r="4" fill="#FFFFFF"/>
+      <circle cx="-31" cy="-2" r="2" fill="#FFFFFF"/>
+
+      <!-- Olho Direito (Grande, dócil com brilho) -->
+      <ellipse cx="28" cy="-5" rx="9" ry="11" fill="#1F2937"/>
+      <circle cx="31" cy="-9" r="4" fill="#FFFFFF"/>
+      <circle cx="25" cy="-2" r="2" fill="#FFFFFF"/>
+
+      <!-- Nariz Grande Oval Típico de Coala (Preto Fosco) -->
+      <ellipse cx="0" cy="14" rx="18" ry="24" fill="#374151" stroke="#1F2937" stroke-width="2"/>
+      <ellipse cx="-4" cy="8" rx="6" ry="10" fill="#6B7280" opacity="0.6"/>
+
+      <!-- Boquinha sorrindo suavemente embaixo do nariz -->
+      <path d="M -8 38 Q 0 45 8 38" fill="none" stroke="#374151" stroke-width="3.5" stroke-linecap="round"/>
+    </g>
+
+    <!-- Braço direito do Coala apoiado na barriga -->
+    <path d="M 215 220 Q 235 250 210 270 Q 190 270 195 240 Z" fill="#E5E7EB" stroke="#9CA3AF" stroke-width="4"/>
+  </g>
+</svg>

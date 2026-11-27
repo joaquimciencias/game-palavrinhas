@@ -1,0 +1,222 @@
+[gd_scene format=3 uid="uid://cmv2dyxfat24h"]
+
+[ext_resource type="Script" uid="uid://dkpr73ge2gcao" path="res://scenes/main_menu/MainMenu.gd" id="1_main_script"]
+[ext_resource type="Script" uid="uid://dy1jxikx8oeuu" path="res://scripts/ui/PS3WavesBackground.gd" id="2_waves"]
+[ext_resource type="Script" uid="uid://bfq6k8fofmcut" path="res://scripts/ui/LetterParticles.gd" id="3_particles"]
+[ext_resource type="Script" uid="uid://cjqpekbw87bp1" path="res://scripts/ui/FrostedButton.gd" id="4_frosted_btn"]
+[ext_resource type="PackedScene" path="res://scenes/components/Title3D.tscn" id="5_title_3d"]
+[ext_resource type="Texture2D" uid="uid://cp1q0p4y1jlre" path="res://assets/images/ui/icon_profile.svg" id="6_prof_icon"]
+[ext_resource type="Texture2D" uid="uid://cvj8c18dxu2lf" path="res://assets/images/ui/icon_toggle_anim.svg" id="7_anim_icon"]
+[ext_resource type="Texture2D" uid="uid://bvfiqffblqlto" path="res://assets/images/ui/icon_mic.svg" id="8_mic_icon"]
+[ext_resource type="Texture2D" uid="uid://d3hffralf3nks" path="res://assets/images/ui/icon_play.svg" id="9_play_icon"]
+[ext_resource type="Texture2D" uid="uid://5sxt0dds0kfj" path="res://assets/images/ui/icon_levels.svg" id="10_levels_icon"]
+[ext_resource type="Texture2D" uid="uid://dulvxs2ef5j7h" path="res://assets/images/ui/icon_settings.svg" id="11_settings_icon"]
+[ext_resource type="Texture2D" uid="uid://c0yuv7g8a0noa" path="res://assets/images/ui/mascot_koala.svg" id="12_koala_tex"]
+[ext_resource type="FontFile" uid="uid://b4q7ogs5mu4ja" path="res://assets/fonts/font_bold.ttf" id="13_font_bold"]
+[ext_resource type="PackedScene" path="res://scenes/main_menu/LevelSelectModal.tscn" id="14_level_modal"]
+[ext_resource type="PackedScene" path="res://scenes/settings/SettingsModal.tscn" id="15_settings_modal"]
+[ext_resource type="PackedScene" path="res://scenes/main_menu/InstructionsModal.tscn" id="16_instructions_modal"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_round_icon"]
+bg_color = Color(0.62, 0.88, 0.94, 0.35)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(1, 1, 1, 0.6)
+corner_radius_top_left = 28
+corner_radius_top_right = 28
+corner_radius_bottom_right = 28
+corner_radius_bottom_left = 28
+shadow_color = Color(0.08, 0.28, 0.38, 0.1)
+shadow_size = 6
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_anim_pill"]
+bg_color = Color(0.62, 0.88, 0.94, 0.38)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(1, 1, 1, 0.65)
+corner_radius_top_left = 25
+corner_radius_top_right = 25
+corner_radius_bottom_right = 25
+corner_radius_bottom_left = 25
+shadow_color = Color(0.08, 0.28, 0.38, 0.1)
+shadow_size = 6
+
+[node name="MainMenu" type="Control" unique_id=732610539]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_main_script")
+
+[node name="PS3WavesBackground" type="ColorRect" parent="." unique_id=477051473]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+script = ExtResource("2_waves")
+
+[node name="LetterParticles" type="Control" parent="." unique_id=733048541]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+script = ExtResource("3_particles")
+
+[node name="TopBar" type="HBoxContainer" parent="." unique_id=1748144981]
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_left = 24.0
+offset_top = 18.0
+offset_right = -24.0
+offset_bottom = 74.0
+grow_horizontal = 2
+theme_override_constants/separation = 16
+
+[node name="ProfileBtn" type="Button" parent="TopBar" unique_id=951980898]
+custom_minimum_size = Vector2(52, 52)
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxFlat_round_icon")
+theme_override_styles/hover = SubResource("StyleBoxFlat_round_icon")
+icon = ExtResource("6_prof_icon")
+icon_alignment = 1
+expand_icon = true
+
+[node name="Spacer" type="Control" parent="TopBar" unique_id=870612284]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="RightHBox" type="HBoxContainer" parent="TopBar" unique_id=2041666636]
+layout_mode = 2
+theme_override_constants/separation = 14
+
+[node name="AnimToggleBtn" type="Button" parent="TopBar/RightHBox" unique_id=1699193047]
+custom_minimum_size = Vector2(170, 50)
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxFlat_anim_pill")
+theme_override_styles/hover = SubResource("StyleBoxFlat_anim_pill")
+
+[node name="InnerHBox" type="HBoxContainer" parent="TopBar/RightHBox/AnimToggleBtn" unique_id=126143132]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 12.0
+offset_right = -12.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme_override_constants/separation = 8
+alignment = 1
+
+[node name="Icon" type="TextureRect" parent="TopBar/RightHBox/AnimToggleBtn/InnerHBox" unique_id=439547178]
+custom_minimum_size = Vector2(26, 26)
+layout_mode = 2
+size_flags_vertical = 4
+mouse_filter = 2
+texture = ExtResource("7_anim_icon")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Label" type="Label" parent="TopBar/RightHBox/AnimToggleBtn/InnerHBox" unique_id=422202936]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.106, 0.31, 0.447, 1)
+theme_override_fonts/font = ExtResource("13_font_bold")
+theme_override_font_sizes/font_size = 12
+text = "ANIMAÇÕES
+(LIGADO)"
+vertical_alignment = 1
+
+[node name="MicBtn" type="Button" parent="TopBar/RightHBox" unique_id=427525850]
+custom_minimum_size = Vector2(50, 50)
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxFlat_round_icon")
+theme_override_styles/hover = SubResource("StyleBoxFlat_round_icon")
+icon = ExtResource("8_mic_icon")
+icon_alignment = 1
+expand_icon = true
+
+[node name="SettingsIconBtn" type="Button" parent="TopBar/RightHBox" unique_id=427525851]
+custom_minimum_size = Vector2(50, 50)
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxFlat_round_icon")
+theme_override_styles/hover = SubResource("StyleBoxFlat_round_icon")
+icon = ExtResource("11_settings_icon")
+icon_alignment = 1
+expand_icon = true
+
+[node name="CenterArea" type="VBoxContainer" parent="." unique_id=1883454803]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -440.0
+offset_top = -305.0
+offset_right = 440.0
+offset_bottom = 325.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 8
+alignment = 1
+
+[node name="Title3D" parent="CenterArea" unique_id=636564065 instance=ExtResource("5_title_3d")]
+layout_mode = 2
+
+[node name="ButtonsVBox" type="VBoxContainer" parent="CenterArea" unique_id=482038531]
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_constants/separation = 16
+
+[node name="PlayBtn" type="Button" parent="CenterArea/ButtonsVBox" unique_id=653978888]
+custom_minimum_size = Vector2(460, 80)
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_fonts/font = ExtResource("13_font_bold")
+theme_override_font_sizes/font_size = 32
+text = "   JOGAR"
+script = ExtResource("4_frosted_btn")
+icon_texture = ExtResource("9_play_icon")
+
+[node name="MascotKoala" type="TextureRect" parent="." unique_id=772754548]
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -275.0
+offset_top = -295.0
+offset_right = -15.0
+offset_bottom = -10.0
+grow_horizontal = 0
+grow_vertical = 0
+mouse_filter = 2
+texture = ExtResource("12_koala_tex")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="LevelSelectModal" parent="." unique_id=1743153490 instance=ExtResource("14_level_modal")]
+visible = false
+layout_mode = 1
+
+[node name="SettingsModal" parent="." unique_id=984317638 instance=ExtResource("15_settings_modal")]
+visible = false
+layout_mode = 1
+
+[node name="InstructionsModal" parent="." unique_id=2124570702 instance=ExtResource("16_instructions_modal")]
+visible = false
+layout_mode = 1

@@ -1,0 +1,27 @@
+[
+  {
+    "word_code": "item_gato",
+    "query": "GATO",
+    "reason": "resolucao 600x480 abaixo do minimo 800"
+  },
+  {
+    "word_code": "item_dado",
+    "query": "DADO",
+    "reason": "download falhou: 429 Client Error: Too many requests. Please contact the Wikimedia SRE team at noc@wikimedia.org and refer to this message. (daab851) for url: https://upload.wikimedia.org/wikipedia/commons/a/a5/6sided_dice.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  {
+    "word_code": "item_kiwi",
+    "query": "KIWI",
+    "reason": "download falhou: 429 Client Error: Too many requests. Please contact the Wikimedia SRE team at noc@wikimedia.org and refer to this message. (daab851) for url: https://upload.wikimedia.org/wikipedia/commons/b/b8/Kiwi_%28Actinidia_chinensis%29_1_Luc_Viatour.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  {
+    "word_code": "item_computador",
+    "query": "COMPUTADOR",
+    "reason": "download falhou: 429 Client Error: Too many requests. Please contact the Wikimedia SRE team at noc@wikimedia.org and refer to this message. (daab851) for url: https://upload.wikimedia.org/wikipedia/commons/8/86/PunchCardDecks.agr.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  {
+    "word_code": "item_independencia",
+    "query": "INDEPENDÊNCIA",
+    "reason": "download falhou: 429 Client Error: Too many requests. Please contact the Wikimedia SRE team at noc@wikimedia.org and refer to this message. (daab851) for url: https://upload.wikimedia.org/wikipedia/commons/4/41/Pedro_Am%C3%A9rico_-_Independ%C3%AAncia_ou_Morte_-_cores_ajustadas.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original"
+  }
+]

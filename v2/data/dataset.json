@@ -1,0 +1,2893 @@
+{
+	"word_set_title": "Palavrinhas - 100 palavras concretas",
+	"word_count": 100,
+	"group_count": 9,
+	"word_groups": [
+		{
+			"group_code": "animais",
+			"group_label": "Animais",
+			"words": [
+				{
+					"audio_file": "res://assets/audio/words/cao.wav",
+					"group_label": "Animais",
+					"image_file": "res://assets/images/items/cao.jpg",
+					"option_words_group_1": [
+						"item_bola",
+						"item_rei",
+						"item_mao"
+					],
+					"option_words_group_2": [
+						"item_bico",
+						"item_boi",
+						"item_rinoceronte"
+					],
+					"option_words_group_3": [
+						"item_pao",
+						"item_sol",
+						"item_mar"
+					],
+					"phrase_flag": false,
+					"syllable_group": 1,
+					"syllable_list": [
+						"cão"
+					],
+					"word_code": "item_cao",
+					"word_text": "CÃO"
+				},
+				{
+					"audio_file": "res://assets/audio/words/boi.wav",
+					"group_label": "Animais",
+					"image_file": "res://assets/images/items/boi.jpg",
+					"option_words_group_1": [
+						"item_uva",
+						"item_flor",
+						"item_mao"
+					],
+					"option_words_group_2": [
+						"item_galo",
+						"item_cavalo",
+						"item_caranguejo"
+					],
+					"option_words_group_3": [
+						"item_pao",
+						"item_cao",
+						"item_sol"
+					],
+					"phrase_flag": false,
+					"syllable_group": 1,
+					"syllable_list": [
+						"boi"
+					],
+					"word_code": "item_boi",
+					"word_text": "BOI"
+				},
+				{
+					"audio_file": "res://assets/audio/words/gato.wav",
+					"group_label": "Animais",
+					"image_file": "res://assets/images/items/gato.jpg",
+					"option_words_group_1": [
+						"item_mar",
+						"item_sal",
+						"item_maca"
+					],
+					"option_words_group_2": [
+						"item_urso",
+						"item_asa",
+						"item_boi"
+					],
+					"option_words_group_3": [
+						"item_lua",
+						"item_pato",
+						"item_galo"
+					],
+					"phrase_flag": false,
+					"syllable_group": 1,
+					"syllable_list": [
+						"ga",
+						"to"
+					],
+					"word_code": "item_gato",
+					"word_text": "GATO"
+				},
+				{
+					"audio_file": "res://assets/audio/words/pato.wav",
+					"group_label": "Animais",
+					"image_file": "res://assets/images/items/pato.jpg",
+					"option_words_group_1": [
+						"item_dado",
+						"item_flor",
+						"item_mel"
+					],
+					"option_words_group_2": [
+						"item_formiga",
+						"item_coelho",
+						"item_elefante"
+					],
+					"option_words_group_3": [
+						"item_lua",
+						"item_gato",
+						"item_galo"
+					],
+					"phrase_flag": false,
+					"syllable_group": 1,
+					"syllable_list": [
+						"pa",
+						"to"
+					],
+					"word_code": "item_pato",
+					"word_text": "PATO"
+				},
+				{
+					"audio_file": "res://assets/audio/words/galo.wav",
+					"group_label": "Animais",
+					"image_file": "res://assets/images/items/galo.jpg",
+					"option_words_group_1": [
+						"item_mao",
+						"item_trem",
+						"item_cafe"
+					],
+					"option_words_group_2": [
+						"item_asa",
+						"item_borboleta",
+						"item_gato"
+					],
+					"option_words_group_3": [
+						"item_lua",
+						"item_gato",
+						"item_pato"
+					],
+					"phrase_flag": false,
+					"syllable_group": 1,
+					"syllable_list": [
+						"ga",
+						"lo"
+					],
+					"word_code": "item_galo",
+					"word_text": "GALO"
+				},
+				{
+					"audio_file": "res://assets/audio/words/peixe.wav",
+					"group_label": "Animais",
+					"image_file": "res://assets/images/items/peixe.jpg",
+					"option_words_group_1": [
+						"item_bola",
+						"item_no",
+						"item_cha"
+					],
+					"option_words_group_2": [
+						"item_gato",
+						"item_cao",
+						"item_girafa"
+					],
+					"option_words_group_3": [
+						"item_lua",
+						"item_gato",
+						"item_pato"
+					],
+					"phrase_flag": false,
+					"syllable_group": 1,
+					"syllable_list": [
+						"pei",
+						"xe"
+					],
+					"word_code": "item_peixe",
+					"word_text": "PEIXE"
+				},
+				{
+					"audio_file": "res://assets/audio/words/urso.wav",
+					"group_label": "Animais",
+					"image_file": "res://assets/images/items/urso.jpg",
+					"option_words_group_1": [
+						"item_cafe",
+						"item_bolo",
+						"item_mar"
+					],
+					"option_words_group_2": [
+						"item_borboleta",
+						"item_boi",
+						"item_sapo"
+					],
+					"option_words_group_3": [
+						"item_lua",
+						"item_gato",
+						"item_pato"
+					],
+					"phrase_flag": false,
+					"syllable_group": 1,
+					"syllable_list": [
+						"ur",
+						"so"
+					],
+					"word_code": "item_urso",
+					"word_text": "URSO"
+				},
+				{
+					"audio_file": "res://assets/audio/words/bico.wav",
+					"group_label": "Animais",
+					"image_file": "res://assets/images/items/bico.jpg",
+					"option_words_group_1": [
+						"item_rei",
+						"item_no",
+						"item_pao"
+					],
+					"option_words_group_2": [
+						"item_tartaruga",
+						"item_caranguejo",
+						"item_golfinho"
+					],
+					"option_words_group_3": [
+						"item_lua",
+						"item_gato",
+						"item_pato"
+					],
+					"phrase_flag": false,
+					"syllable_group": 1,
+					"syllable_list": [
+						"bi",
+						"co"
+					],
+					"word_code": "item_bico",
+					"word_text": "BICO"
+				},
+				{
+					"audio_file": "res://assets/audio/words/asa.wav",
+					"group_label": "Animais",
+					"image_file": "res://assets/images/items/asa.jpg",
+					"option_words_group_1": [
+						"item_sol",
+						"item_bola",
+						"item_mao"
+					],
+					"option_words_group_2": [
+						"item_peixe",
+						"item_formiga",
+						"item_elefante"
+					],
+					"option_words_group_3": [
+						"item_lua",
+						"item_gato",
+						"item_pato"
+					],
+					"phrase_flag": false,
+					"syllable_group": 1,
+					"syllable_list": [
+						"a",
+						"sa"
+					],
+					"word_code": "item_asa",
+					"word_text": "ASA"
+				},
+				{
+					"audio_file": "res://assets/audio/words/sapo.wav",
+					"group_label": "Animais",
+					"image_file": "res://assets/images/items/sapo.jpg",
+					"option_words_group_1": [
+						"item_bolo",
+						"item_no",
+						"item_maca"
+					],
+					"option_words_group_2": [
+						"item_cao",
+						"item_coelho",
+						"item_galo"
+					],
+					"option_words_group_3": [
+						"item_lua",
+						"item_gato",
+						"item_pato"
+					],
+					"phrase_flag": false,
+					"syllable_group": 1,
+					"syllable_list": [
+						"sa",
+						"po"
+					],
+					"word_code": "item_sapo",
+					"word_text": "SAPO"
+				},
+				{
+					"audio_file": "res://assets/audio/words/coelho.wav",
+					"group_label": "Animais",
+					"image_file": "res://assets/images/items/coelho.jpg",
+					"option_words_group_1": [
+						"item_morango",
+						"item_espinafre",
+						"item_laranja"
+					],
+					"option_words_group_2": [
+						"item_macaco",
+						"item_tartaruga",
+						"item_galo"
+					],
+					"option_words_group_3": [
+						"item_girafa",
+						"item_formiga",
+						"item_golfinho"
+					],
+					"phrase_flag": false,
+					"syllable_group": 2,
+					"syllable_list": [
+						"co",
+						"e",
+						"lho"
+					],
+					"word_code": "item_coelho",
+					"word_text": "COELHO"
+				},
+				{
+					"audio_file": "res://assets/audio/words/girafa.wav",
+					"group_label": "Animais",
+					"image_file": "res://assets/images/items/girafa.jpg",
+					"option_words_group_1": [
+						"item_camiseta",
+						"item_arvore",
+						"item_computador"
+					],
+					"option_words_group_2": [
+						"item_borboleta",
+						"item_crocodilo",
+						"item_boi"
+					],
+					"option_words_group_3": [
+						"item_coelho",
+						"item_formiga",
+						"item_golfinho"
+					],
+					"phrase_flag": false,
+					"syllable_group": 2,
+					"syllable_list": [
+						"gi",
+						"ra",
+						"fa"
+					],
+					"word_code": "item_girafa",
+					"word_text": "GIRAFA"
+				},
+				{
+					"audio_file": "res://assets/audio/words/formiga.wav",
+					"group_label": "Animais",
+					"image_file": "res://assets/images/items/formiga.jpg",
+					"option_words_group_1": [
+						"item_boneca",
+						"item_laranja",
+						"item_espinafre"
+					],
+					"option_words_group_2": [
+						"item_rinoceronte",
+						"item_sapo",
+						"item_cao"
+					],
+					"option_words_group_3": [
+						"item_coelho",
+						"item_girafa",
+						"item_golfinho"
+					],
+					"phrase_flag": false,
+					"syllable_group": 2,
+					"syllable_list": [
+						"for",
+						"mi",
+						"ga"
+					],
+					"word_code": "item_formiga",
+					"word_text": "FORMIGA"
+				},
+				{
+					"audio_file": "res://assets/audio/words/golfinho.wav",
+					"group_label": "Animais",
+					"image_file": "res://assets/images/items/golfinho.jpg",
+					"option_words_group_1": [
+						"item_laranja",
+						"item_peteca",
+						"item_morango"
+					],
+					"option_words_group_2": [
+						"item_formiga",
+						"item_macaco",
+						"item_tartaruga"
+					],
+					"option_words_group_3": [
+						"item_coelho",
+						"item_girafa",
+						"item_formiga"
+					],
+					"phrase_flag": false,
+					"syllable_group": 2,
+					"syllable_list": [
+						"gol",
+						"fi",
+						"nho"
+					],
+					"word_code": "item_golfinho",
+					"word_text": "GOLFINHO"
+				},
+				{
+					"audio_file": "res://assets/audio/words/cigarra.wav",
+					"group_label": "Animais",
+					"image_file": "res://assets/images/items/cigarra.jpg",
+					"option_words_group_1": [
+						"item_computador",
+						"item_cenoura",
+						"item_geladeira"
+					],
+					"option_words_group_2": [
+						"item_urso",
+						"item_borboleta",
+						"item_galo"
+					],
+					"option_words_group_3": [
+						"item_coelho",
+						"item_girafa",
+						"item_formiga"
+					],
+					"phrase_flag": false,
+					"syllable_group": 2,
+					"syllable_list": [
+						"ci",
+						"gar",
+						"ra"
+					],
+					"word_code": "item_cigarra",
+					"word_text": "CIGARRA"
+				},
+				{
+					"audio_file": "res://assets/audio/words/cavalo.wav",
+					"group_label": "Animais",
+					"image_file": "res://assets/images/items/cavalo.jpg",
+					"option_words_group_1": [
+						"item_abacaxi",
+						"item_caminhao",
+						"item_cenoura"
+					],
+					"option_words_group_2": [
+						"item_tartaruga",
+						"item_golfinho",
+						"item_girafa"
+					],
+					"option_words_group_3": [
+						"item_coelho",
+						"item_girafa",
+						"item_formiga"
+					],
+					"phrase_flag": false,
+					"syllable_group": 2,
+					"syllable_list": [
+						"ca",
+						"va",
+						"lo"
+					],
+					"word_code": "item_cavalo",
+					"word_text": "CAVALO"
+				},
+				{
+					"audio_file": "res://assets/audio/words/macaco.wav",
+					"group_label": "Animais",
+					"image_file": "res://assets/images/items/macaco.jpg",
+					"option_words_group_1": [
+						"item_iogurte",
+						"item_espinafre",
+						"item_onibus"
+					],
+					"option_words_group_2": [
+						"item_cigarra",
+						"item_borboleta",
+						"item_sapo"
+					],
+					"option_words_group_3": [
+						"item_coelho",
+						"item_girafa",
+						"item_formiga"
+					],
+					"phrase_flag": false,
+					"syllable_group": 2,
+					"syllable_list": [
+						"ma",
+						"ca",
+						"co"
+					],
+					"word_code": "item_macaco",
+					"word_text": "MACACO"
+				},
+				{
+					"audio_file": "res://assets/audio/words/elefante.wav",
+					"group_label": "Animais",
+					"image_file": "res://assets/images/items/elefante.jpg",
+					"option_words_group_1": [
+						"item_laranja",
+						"item_geladeira",
+						"item_boneca"
+					],
+					"option_words_group_2": [
+						"item_hipopotamo",
+						"item_coelho",
+						"item_gato"
+					],
+					"option_words_group_3": [
+						"item_borboleta",
+						"item_tartaruga",
+						"item_abacaxi"
+					],
+					"phrase_flag": false,
+					"syllable_group": 2,
+					"syllable_list": [
+						"e",
+						"le",
+						"fan",
+						"te"
+					],
+					"word_code": "item_elefante",
+					"word_text": "ELEFANTE"
+				},
+				{
+					"audio_file": "res://assets/audio/words/borboleta.wav",
+					"group_label": "Animais",
+					"image_file": "res://assets/images/items/borboleta.jpg",
+					"option_words_group_1": [
+						"item_geladeira",
+						"item_laranja",
+						"item_arvore"
+					],
+					"option_words_group_2": [
+						"item_cavalo",
+						"item_peixe",
+						"item_pato"
+					],
+					"option_words_group_3": [
+						"item_elefante",
+						"item_tartaruga",
+						"item_abacaxi"
+					],
+					"phrase_flag": false,
+					"syllable_group": 2,
+					"syllable_list": [
+						"bor",
+						"bo",
+						"le",
+						"ta"
+					],
+					"word_code": "item_borboleta",
+					"word_text": "BORBOLETA"
+				},
+				{
+					"audio_file": "res://assets/audio/words/tartaruga.wav",
+					"group_label": "Animais",
+					"image_file": "res://assets/images/items/tartaruga.jpg",
+					"option_words_group_1": [
+						"item_camiseta",
+						"item_abacaxi",
+						"item_cenoura"
+					],
+					"option_words_group_2": [
+						"item_elefante",
+						"item_cao",
+						"item_pato"
+					],
+					"option_words_group_3": [
+						"item_elefante",
+						"item_borboleta",
+						"item_abacaxi"
+					],
+					"phrase_flag": false,
+					"syllable_group": 2,
+					"syllable_list": [
+						"tar",
+						"ta",
+						"ru",
+						"ga"
+					],
+					"word_code": "item_tartaruga",
+					"word_text": "TARTARUGA"
+				},
+				{
+					"audio_file": "res://assets/audio/words/caranguejo.wav",
+					"group_label": "Animais",
+					"image_file": "res://assets/images/items/caranguejo.jpg",
+					"option_words_group_1": [
+						"item_iogurte",
+						"item_onibus",
+						"item_espinafre"
+					],
+					"option_words_group_2": [
+						"item_cigarra",
+						"item_macaco",
+						"item_rinoceronte"
+					],
+					"option_words_group_3": [
+						"item_elefante",
+						"item_borboleta",
+						"item_tartaruga"
+					],
+					"phrase_flag": false,
+					"syllable_group": 2,
+					"syllable_list": [
+						"ca",
+						"ran",
+						"gue",
+						"jo"
+					],
+					"word_code": "item_caranguejo",
+					"word_text": "CARANGUEJO"
+				},
+				{
+					"audio_file": "res://assets/audio/words/crocodilo.wav",
+					"group_label": "Animais",
+					"image_file": "res://assets/images/items/crocodilo.jpg",
+					"option_words_group_1": [
+						"item_abobora",
+						"item_geladeira",
+						"item_computador"
+					],
+					"option_words_group_2": [
+						"item_borboleta",
+						"item_peixe",
+						"item_golfinho"
+					],
+					"option_words_group_3": [
+						"item_elefante",
+						"item_borboleta",
+						"item_tartaruga"
+					],
+					"phrase_flag": false,
+					"syllable_group": 2,
+					"syllable_list": [
+						"cro",
+						"co",
+						"di",
+						"lo"
+					],
+					"word_code": "item_crocodilo",
+					"word_text": "CROCODILO"
+				},
+				{
+					"audio_file": "res://assets/audio/words/rinoceronte.wav",
+					"group_label": "Animais",
+					"image_file": "res://assets/images/items/rinoceronte.jpg",
+					"option_words_group_1": [
+						"item_motocicleta",
+						"item_supermercado",
+						"item_universidade"
+					],
+					"option_words_group_2": [
+						"item_cao",
+						"item_pato",
+						"item_hipopotamo"
+					],
+					"option_words_group_3": [
+						"item_calculadora",
+						"item_laboratorio",
+						"item_escadaria"
+					],
+					"phrase_flag": false,
+					"syllable_group": 3,
+					"syllable_list": [
+						"ri",
+						"no",
+						"ce",
+						"ron",
+						"te"
+					],
+					"word_code": "item_rinoceronte",
+					"word_text": "RINOCERONTE"
+				},
+				{
+					"audio_file": "res://assets/audio/words/hipopotamo.wav",
+					"group_label": "Animais",
+					"image_file": "res://assets/images/items/hipopotamo.jpg",
+					"option_words_group_1": [
+						"item_marionete",
+						"item_dinamite",
+						"item_carpinteiro"
+					],
+					"option_words_group_2": [
+						"item_rinoceronte",
+						"item_cavalo",
+						"item_peixe"
+					],
+					"option_words_group_3": [
+						"item_calculadora",
+						"item_laboratorio",
+						"item_escadaria"
+					],
+					"phrase_flag": false,
+					"syllable_group": 3,
+					"syllable_list": [
+						"hi",
+						"po",
+						"pó",
+						"ta",
+						"mo"
+					],
+					"word_code": "item_hipopotamo",
+					"word_text": "HIPOPÓTAMO"
+				}
+			]
+		},
+		{
+			"group_code": "alimentos",
+			"group_label": "Alimentos",
+			"words": [
+				{
+					"audio_file": "res://assets/audio/words/pao.wav",
+					"group_label": "Alimentos",
+					"image_file": "res://assets/images/items/pao.jpg",
+					"option_words_group_1": [
+						"item_urso",
+						"item_peixe",
+						"item_mar"
+					],
+					"option_words_group_2": [
+						"item_banana",
+						"item_ovo",
+						"item_cenoura"
+					],
+					"option_words_group_3": [
+						"item_cao",
+						"item_sol",
+						"item_mar"
+					],
+					"phrase_flag": false,
+					"syllable_group": 1,
+					"syllable_list": [
+						"pão"
+					],
+					"word_code": "item_pao",
+					"word_text": "PÃO"
+				},
+				{
+					"audio_file": "res://assets/audio/words/cha.wav",
+					"group_label": "Alimentos",
+					"image_file": "res://assets/images/items/cha.jpg",
+					"option_words_group_1": [
+						"item_cao",
+						"item_sol",
+						"item_trem"
+					],
+					"option_words_group_2": [
+						"item_abobora",
+						"item_espinafre",
+						"item_bolo"
+					],
+					"option_words_group_3": [
+						"item_pao",
+						"item_cao",
+						"item_sol"
+					],
+					"phrase_flag": false,
+					"syllable_group": 1,
+					"syllable_list": [
+						"chá"
+					],
+					"word_code": "item_cha",
+					"word_text": "CHÁ"
+				},
+				{
+					"audio_file": "res://assets/audio/words/mel.wav",
+					"group_label": "Alimentos",
+					"image_file": "res://assets/images/items/mel.jpg",
+					"option_words_group_1": [
+						"item_peixe",
+						"item_asa",
+						"item_urso"
+					],
+					"option_words_group_2": [
+						"item_abobora",
+						"item_kiwi",
+						"item_banana"
+					],
+					"option_words_group_3": [
+						"item_pao",
+						"item_cao",
+						"item_sol"
+					],
+					"phrase_flag": false,
+					"syllable_group": 1,
+					"syllable_list": [
+						"mel"
+					],
+					"word_code": "item_mel",
+					"word_text": "MEL"
+				},
+				{
+					"audio_file": "res://assets/audio/words/sal.wav",
+					"group_label": "Alimentos",
+					"image_file": "res://assets/images/items/sal.jpg",
+					"option_words_group_1": [
+						"item_sapo",
+						"item_dado",
+						"item_bola"
+					],
+					"option_words_group_2": [
+						"item_abobora",
+						"item_iogurte",
+						"item_jabuticaba"
+					],
+					"option_words_group_3": [
+						"item_pao",
+						"item_cao",
+						"item_sol"
+					],
+					"phrase_flag": false,
+					"syllable_group": 1,
+					"syllable_list": [
+						"sal"
+					],
+					"word_code": "item_sal",
+					"word_text": "SAL"
+				},
+				{
+					"audio_file": "res://assets/audio/words/ovo.wav",
+					"group_label": "Alimentos",
+					"image_file": "res://assets/images/items/ovo.jpg",
+					"option_words_group_1": [
+						"item_pipa",
+						"item_trem",
+						"item_bola"
+					],
+					"option_words_group_2": [
+						"item_morango",
+						"item_maca",
+						"item_sal"
+					],
+					"option_words_group_3": [
+						"item_lua",
+						"item_gato",
+						"item_pato"
+					],
+					"phrase_flag": false,
+					"syllable_group": 1,
+					"syllable_list": [
+						"o",
+						"vo"
+					],
+					"word_code": "item_ovo",
+					"word_text": "OVO"
+				},
+				{
+					"audio_file": "res://assets/audio/words/bolo.wav",
+					"group_label": "Alimentos",
+					"image_file": "res://assets/images/items/bolo.jpg",
+					"option_words_group_1": [
+						"item_lua",
+						"item_pa",
+						"item_urso"
+					],
+					"option_words_group_2": [
+						"item_abobora",
+						"item_banana",
+						"item_ovo"
+					],
+					"option_words_group_3": [
+						"item_lua",
+						"item_gato",
+						"item_pato"
+					],
+					"phrase_flag": false,
+					"syllable_group": 1,
+					"syllable_list": [
+						"bo",
+						"lo"
+					],
+					"word_code": "item_bolo",
+					"word_text": "BOLO"
+				},
+				{
+					"audio_file": "res://assets/audio/words/uva.wav",
+					"group_label": "Alimentos",
+					"image_file": "res://assets/images/items/uva.jpg",
+					"option_words_group_1": [
+						"item_boi",
+						"item_rei",
+						"item_mar"
+					],
+					"option_words_group_2": [
+						"item_cha",
+						"item_cafe",
+						"item_maca"
+					],
+					"option_words_group_3": [
+						"item_lua",
+						"item_gato",
+						"item_pato"
+					],
+					"phrase_flag": false,
+					"syllable_group": 1,
+					"syllable_list": [
+						"u",
+						"va"
+					],
+					"word_code": "item_uva",
+					"word_text": "UVA"
+				},
+				{
+					"audio_file": "res://assets/audio/words/cafe.wav",
+					"group_label": "Alimentos",
+					"image_file": "res://assets/images/items/cafe.jpg",
+					"option_words_group_1": [
+						"item_cao",
+						"item_sapo",
+						"item_urso"
+					],
+					"option_words_group_2": [
+						"item_uva",
+						"item_espinafre",
+						"item_jabuticaba"
+					],
+					"option_words_group_3": [
+						"item_lua",
+						"item_gato",
+						"item_pato"
+					],
+					"phrase_flag": false,
+					"syllable_group": 1,
+					"syllable_list": [
+						"ca",
+						"fé"
+					],
+					"word_code": "item_cafe",
+					"word_text": "CAFÉ"
+				},
+				{
+					"audio_file": "res://assets/audio/words/kiwi.wav",
+					"group_label": "Alimentos",
+					"image_file": "res://assets/images/items/kiwi.jpg",
+					"option_words_group_1": [
+						"item_trem",
+						"item_asa",
+						"item_cao"
+					],
+					"option_words_group_2": [
+						"item_melancia",
+						"item_ovo",
+						"item_cafe"
+					],
+					"option_words_group_3": [
+						"item_lua",
+						"item_gato",
+						"item_pato"
+					],
+					"phrase_flag": false,
+					"syllable_group": 1,
+					"syllable_list": [
+						"ki",
+						"wi"
+					],
+					"word_code": "item_kiwi",
+					"word_text": "KIWI"
+				},
+				{
+					"audio_file": "res://assets/audio/words/maca.wav",
+					"group_label": "Alimentos",
+					"image_file": "res://assets/images/items/maca.jpg",
+					"option_words_group_1": [
+						"item_pipa",
+						"item_pe",
+						"item_pato"
+					],
+					"option_words_group_2": [
+						"item_chocolate",
+						"item_pao",
+						"item_morango"
+					],
+					"option_words_group_3": [
+						"item_lua",
+						"item_gato",
+						"item_pato"
+					],
+					"phrase_flag": false,
+					"syllable_group": 1,
+					"syllable_list": [
+						"ma",
+						"çã"
+					],
+					"word_code": "item_maca",
+					"word_text": "MAÇÃ"
+				},
+				{
+					"audio_file": "res://assets/audio/words/banana.wav",
+					"group_label": "Alimentos",
+					"image_file": "res://assets/images/items/banana.jpg",
+					"option_words_group_1": [
+						"item_cigarra",
+						"item_boneca",
+						"item_girafa"
+					],
+					"option_words_group_2": [
+						"item_cafe",
+						"item_laranja",
+						"item_pao"
+					],
+					"option_words_group_3": [
+						"item_coelho",
+						"item_girafa",
+						"item_formiga"
+					],
+					"phrase_flag": false,
+					"syllable_group": 2,
+					"syllable_list": [
+						"ba",
+						"na",
+						"na"
+					],
+					"word_code": "item_banana",
+					"word_text": "BANANA"
+				},
+				{
+					"audio_file": "res://assets/audio/words/cenoura.wav",
+					"group_label": "Alimentos",
+					"image_file": "res://assets/images/items/cenoura.jpg",
+					"option_words_group_1": [
+						"item_crocodilo",
+						"item_girafa",
+						"item_caranguejo"
+					],
+					"option_words_group_2": [
+						"item_kiwi",
+						"item_espinafre",
+						"item_chocolate"
+					],
+					"option_words_group_3": [
+						"item_coelho",
+						"item_girafa",
+						"item_formiga"
+					],
+					"phrase_flag": false,
+					"syllable_group": 2,
+					"syllable_list": [
+						"ce",
+						"nou",
+						"ra"
+					],
+					"word_code": "item_cenoura",
+					"word_text": "CENOURA"
+				},
+				{
+					"audio_file": "res://assets/audio/words/morango.wav",
+					"group_label": "Alimentos",
+					"image_file": "res://assets/images/items/morango.jpg",
+					"option_words_group_1": [
+						"item_formiga",
+						"item_coelho",
+						"item_golfinho"
+					],
+					"option_words_group_2": [
+						"item_banana",
+						"item_maca",
+						"item_bolo"
+					],
+					"option_words_group_3": [
+						"item_coelho",
+						"item_girafa",
+						"item_formiga"
+					],
+					"phrase_flag": false,
+					"syllable_group": 2,
+					"syllable_list": [
+						"mo",
+						"ran",
+						"go"
+					],
+					"word_code": "item_morango",
+					"word_text": "MORANGO"
+				},
+				{
+					"audio_file": "res://assets/audio/words/iogurte.wav",
+					"group_label": "Alimentos",
+					"image_file": "res://assets/images/items/iogurte.jpg",
+					"option_words_group_1": [
+						"item_macaco",
+						"item_cigarra",
+						"item_arvore"
+					],
+					"option_words_group_2": [
+						"item_ovo",
+						"item_melancia",
+						"item_espinafre"
+					],
+					"option_words_group_3": [
+						"item_coelho",
+						"item_girafa",
+						"item_formiga"
+					],
+					"phrase_flag": false,
+					"syllable_group": 2,
+					"syllable_list": [
+						"io",
+						"gur",
+						"te"
+					],
+					"word_code": "item_iogurte",
+					"word_text": "IOGURTE"
+				},
+				{
+					"audio_file": "res://assets/audio/words/laranja.wav",
+					"group_label": "Alimentos",
+					"image_file": "res://assets/images/items/laranja.jpg",
+					"option_words_group_1": [
+						"item_caranguejo",
+						"item_cavalo",
+						"item_crocodilo"
+					],
+					"option_words_group_2": [
+						"item_morango",
+						"item_sal",
+						"item_cha"
+					],
+					"option_words_group_3": [
+						"item_coelho",
+						"item_girafa",
+						"item_formiga"
+					],
+					"phrase_flag": false,
+					"syllable_group": 2,
+					"syllable_list": [
+						"la",
+						"ran",
+						"ja"
+					],
+					"word_code": "item_laranja",
+					"word_text": "LARANJA"
+				},
+				{
+					"audio_file": "res://assets/audio/words/abacaxi.wav",
+					"group_label": "Alimentos",
+					"image_file": "res://assets/images/items/abacaxi.jpg",
+					"option_words_group_1": [
+						"item_arvore",
+						"item_bicicleta",
+						"item_cobertores"
+					],
+					"option_words_group_2": [
+						"item_ovo",
+						"item_uva",
+						"item_chocolate"
+					],
+					"option_words_group_3": [
+						"item_elefante",
+						"item_borboleta",
+						"item_tartaruga"
+					],
+					"phrase_flag": false,
+					"syllable_group": 2,
+					"syllable_list": [
+						"a",
+						"ba",
+						"ca",
+						"xi"
+					],
+					"word_code": "item_abacaxi",
+					"word_text": "ABACAXI"
+				},
+				{
+					"audio_file": "res://assets/audio/words/abobora.wav",
+					"group_label": "Alimentos",
+					"image_file": "res://assets/images/items/abobora.jpg",
+					"option_words_group_1": [
+						"item_coelho",
+						"item_elefante",
+						"item_camiseta"
+					],
+					"option_words_group_2": [
+						"item_cha",
+						"item_espinafre",
+						"item_uva"
+					],
+					"option_words_group_3": [
+						"item_elefante",
+						"item_borboleta",
+						"item_tartaruga"
+					],
+					"phrase_flag": false,
+					"syllable_group": 2,
+					"syllable_list": [
+						"a",
+						"bó",
+						"bo",
+						"ra"
+					],
+					"word_code": "item_abobora",
+					"word_text": "ABÓBORA"
+				},
+				{
+					"audio_file": "res://assets/audio/words/espinafre.wav",
+					"group_label": "Alimentos",
+					"image_file": "res://assets/images/items/espinafre.jpg",
+					"option_words_group_1": [
+						"item_boneca",
+						"item_tartaruga",
+						"item_onibus"
+					],
+					"option_words_group_2": [
+						"item_abobora",
+						"item_cha",
+						"item_abacaxi"
+					],
+					"option_words_group_3": [
+						"item_elefante",
+						"item_borboleta",
+						"item_tartaruga"
+					],
+					"phrase_flag": false,
+					"syllable_group": 2,
+					"syllable_list": [
+						"es",
+						"pi",
+						"na",
+						"fre"
+					],
+					"word_code": "item_espinafre",
+					"word_text": "ESPINAFRE"
+				},
+				{
+					"audio_file": "res://assets/audio/words/chocolate.wav",
+					"group_label": "Alimentos",
+					"image_file": "res://assets/images/items/chocolate.jpg",
+					"option_words_group_1": [
+						"item_borboleta",
+						"item_girafa",
+						"item_coelho"
+					],
+					"option_words_group_2": [
+						"item_uva",
+						"item_mel",
+						"item_espinafre"
+					],
+					"option_words_group_3": [
+						"item_elefante",
+						"item_borboleta",
+						"item_tartaruga"
+					],
+					"phrase_flag": false,
+					"syllable_group": 2,
+					"syllable_list": [
+						"cho",
+						"co",
+						"la",
+						"te"
+					],
+					"word_code": "item_chocolate",
+					"word_text": "CHOCOLATE"
+				},
+				{
+					"audio_file": "res://assets/audio/words/jabuticaba.wav",
+					"group_label": "Alimentos",
+					"image_file": "res://assets/images/items/jabuticaba.jpg",
+					"option_words_group_1": [
+						"item_motocicleta",
+						"item_escadaria",
+						"item_liquidificador"
+					],
+					"option_words_group_2": [
+						"item_laranja",
+						"item_chocolate",
+						"item_abobora"
+					],
+					"option_words_group_3": [
+						"item_calculadora",
+						"item_laboratorio",
+						"item_escadaria"
+					],
+					"phrase_flag": false,
+					"syllable_group": 3,
+					"syllable_list": [
+						"ja",
+						"bu",
+						"ti",
+						"ca",
+						"ba"
+					],
+					"word_code": "item_jabuticaba",
+					"word_text": "JABUTICABA"
+				},
+				{
+					"audio_file": "res://assets/audio/words/melancia.wav",
+					"group_label": "Alimentos",
+					"image_file": "res://assets/images/items/melancia.jpg",
+					"option_words_group_1": [
+						"item_liquidificador",
+						"item_escadaria",
+						"item_supermercado"
+					],
+					"option_words_group_2": [
+						"item_sal",
+						"item_cenoura",
+						"item_bolo"
+					],
+					"option_words_group_3": [
+						"item_dinamite",
+						"item_pistoleiro",
+						"item_enfermeira"
+					],
+					"phrase_flag": false,
+					"syllable_group": 3,
+					"syllable_list": [
+						"me",
+						"lan",
+						"ci",
+						"a"
+					],
+					"word_code": "item_melancia",
+					"word_text": "MELANCIA"
+				}
+			]
+		},
+		{
+			"group_code": "natureza_corpo",
+			"group_label": "Natureza e Corpo",
+			"words": [
+				{
+					"audio_file": "res://assets/audio/words/sol.wav",
+					"group_label": "Natureza e Corpo",
+					"image_file": "res://assets/images/items/sol.jpg",
+					"option_words_group_1": [
+						"item_pao",
+						"item_mel",
+						"item_urso"
+					],
+					"option_words_group_2": [
+						"item_flor",
+						"item_arvore",
+						"item_mar"
+					],
+					"option_words_group_3": [
+						"item_pao",
+						"item_cao",
+						"item_mar"
+					],
+					"phrase_flag": false,
+					"syllable_group": 1,
+					"syllable_list": [
+						"sol"
+					],
+					"word_code": "item_sol",
+					"word_text": "SOL"
+				},
+				{
+					"audio_file": "res://assets/audio/words/mar.wav",
+					"group_label": "Natureza e Corpo",
+					"image_file": "res://assets/images/items/mar.jpg",
+					"option_words_group_1": [
+						"item_bolo",
+						"item_sapo",
+						"item_gato"
+					],
+					"option_words_group_2": [
+						"item_lua",
+						"item_arvore",
+						"item_pe"
+					],
+					"option_words_group_3": [
+						"item_pao",
+						"item_cao",
+						"item_sol"
+					],
+					"phrase_flag": false,
+					"syllable_group": 1,
+					"syllable_list": [
+						"mar"
+					],
+					"word_code": "item_mar",
+					"word_text": "MAR"
+				},
+				{
+					"audio_file": "res://assets/audio/words/flor.wav",
+					"group_label": "Natureza e Corpo",
+					"image_file": "res://assets/images/items/flor.jpg",
+					"option_words_group_1": [
+						"item_bolo",
+						"item_asa",
+						"item_sapo"
+					],
+					"option_words_group_2": [
+						"item_mao",
+						"item_mar",
+						"item_pe"
+					],
+					"option_words_group_3": [
+						"item_pao",
+						"item_cao",
+						"item_sol"
+					],
+					"phrase_flag": false,
+					"syllable_group": 1,
+					"syllable_list": [
+						"flor"
+					],
+					"word_code": "item_flor",
+					"word_text": "FLOR"
+				},
+				{
+					"audio_file": "res://assets/audio/words/pe.wav",
+					"group_label": "Natureza e Corpo",
+					"image_file": "res://assets/images/items/pe.jpg",
+					"option_words_group_1": [
+						"item_bolo",
+						"item_pao",
+						"item_peixe"
+					],
+					"option_words_group_2": [
+						"item_mao",
+						"item_flor",
+						"item_mar"
+					],
+					"option_words_group_3": [
+						"item_pao",
+						"item_cao",
+						"item_sol"
+					],
+					"phrase_flag": false,
+					"syllable_group": 1,
+					"syllable_list": [
+						"pé"
+					],
+					"word_code": "item_pe",
+					"word_text": "PÉ"
+				},
+				{
+					"audio_file": "res://assets/audio/words/mao.wav",
+					"group_label": "Natureza e Corpo",
+					"image_file": "res://assets/images/items/mao.jpg",
+					"option_words_group_1": [
+						"item_bolo",
+						"item_cha",
+						"item_bola"
+					],
+					"option_words_group_2": [
+						"item_flor",
+						"item_arvore",
+						"item_lua"
+					],
+					"option_words_group_3": [
+						"item_pao",
+						"item_cao",
+						"item_sol"
+					],
+					"phrase_flag": false,
+					"syllable_group": 1,
+					"syllable_list": [
+						"mão"
+					],
+					"word_code": "item_mao",
+					"word_text": "MÃO"
+				},
+				{
+					"audio_file": "res://assets/audio/words/lua.wav",
+					"group_label": "Natureza e Corpo",
+					"image_file": "res://assets/images/items/lua.jpg",
+					"option_words_group_1": [
+						"item_pipa",
+						"item_cha",
+						"item_pa"
+					],
+					"option_words_group_2": [
+						"item_arvore",
+						"item_pe",
+						"item_flor"
+					],
+					"option_words_group_3": [
+						"item_gato",
+						"item_pato",
+						"item_galo"
+					],
+					"phrase_flag": false,
+					"syllable_group": 1,
+					"syllable_list": [
+						"lu",
+						"a"
+					],
+					"word_code": "item_lua",
+					"word_text": "LUA"
+				},
+				{
+					"audio_file": "res://assets/audio/words/arvore.wav",
+					"group_label": "Natureza e Corpo",
+					"image_file": "res://assets/images/items/arvore.jpg",
+					"option_words_group_1": [
+						"item_banana",
+						"item_peteca",
+						"item_elefante"
+					],
+					"option_words_group_2": [
+						"item_mar",
+						"item_lua",
+						"item_sol"
+					],
+					"option_words_group_3": [
+						"item_coelho",
+						"item_girafa",
+						"item_formiga"
+					],
+					"phrase_flag": false,
+					"syllable_group": 2,
+					"syllable_list": [
+						"ár",
+						"vo",
+						"re"
+					],
+					"word_code": "item_arvore",
+					"word_text": "ÁRVORE"
+				}
+			]
+		},
+		{
+			"group_code": "brinquedos",
+			"group_label": "Brinquedos",
+			"words": [
+				{
+					"audio_file": "res://assets/audio/words/bola.wav",
+					"group_label": "Brinquedos",
+					"image_file": "res://assets/images/items/bola.jpg",
+					"option_words_group_1": [
+						"item_peixe",
+						"item_mel",
+						"item_rei"
+					],
+					"option_words_group_2": [
+						"item_pipa",
+						"item_boneca",
+						"item_marionete"
+					],
+					"option_words_group_3": [
+						"item_lua",
+						"item_gato",
+						"item_pato"
+					],
+					"phrase_flag": false,
+					"syllable_group": 1,
+					"syllable_list": [
+						"bo",
+						"la"
+					],
+					"word_code": "item_bola",
+					"word_text": "BOLA"
+				},
+				{
+					"audio_file": "res://assets/audio/words/dado.wav",
+					"group_label": "Brinquedos",
+					"image_file": "res://assets/images/items/dado.jpg",
+					"option_words_group_1": [
+						"item_asa",
+						"item_bolo",
+						"item_maca"
+					],
+					"option_words_group_2": [
+						"item_marionete",
+						"item_peteca",
+						"item_pipa"
+					],
+					"option_words_group_3": [
+						"item_lua",
+						"item_gato",
+						"item_pato"
+					],
+					"phrase_flag": false,
+					"syllable_group": 1,
+					"syllable_list": [
+						"da",
+						"do"
+					],
+					"word_code": "item_dado",
+					"word_text": "DADO"
+				},
+				{
+					"audio_file": "res://assets/audio/words/pipa.wav",
+					"group_label": "Brinquedos",
+					"image_file": "res://assets/images/items/pipa.jpg",
+					"option_words_group_1": [
+						"item_sol",
+						"item_boi",
+						"item_kiwi"
+					],
+					"option_words_group_2": [
+						"item_marionete",
+						"item_dado",
+						"item_peteca"
+					],
+					"option_words_group_3": [
+						"item_lua",
+						"item_gato",
+						"item_pato"
+					],
+					"phrase_flag": false,
+					"syllable_group": 1,
+					"syllable_list": [
+						"pi",
+						"pa"
+					],
+					"word_code": "item_pipa",
+					"word_text": "PIPA"
+				},
+				{
+					"audio_file": "res://assets/audio/words/boneca.wav",
+					"group_label": "Brinquedos",
+					"image_file": "res://assets/images/items/boneca.jpg",
+					"option_words_group_1": [
+						"item_abacaxi",
+						"item_tartaruga",
+						"item_chocolate"
+					],
+					"option_words_group_2": [
+						"item_marionete",
+						"item_peteca",
+						"item_dado"
+					],
+					"option_words_group_3": [
+						"item_coelho",
+						"item_girafa",
+						"item_formiga"
+					],
+					"phrase_flag": false,
+					"syllable_group": 2,
+					"syllable_list": [
+						"bo",
+						"ne",
+						"ca"
+					],
+					"word_code": "item_boneca",
+					"word_text": "BONECA"
+				},
+				{
+					"audio_file": "res://assets/audio/words/peteca.wav",
+					"group_label": "Brinquedos",
+					"image_file": "res://assets/images/items/peteca.jpg",
+					"option_words_group_1": [
+						"item_elefante",
+						"item_cigarra",
+						"item_onibus"
+					],
+					"option_words_group_2": [
+						"item_boneca",
+						"item_pipa",
+						"item_bola"
+					],
+					"option_words_group_3": [
+						"item_coelho",
+						"item_girafa",
+						"item_formiga"
+					],
+					"phrase_flag": false,
+					"syllable_group": 2,
+					"syllable_list": [
+						"pe",
+						"te",
+						"ca"
+					],
+					"word_code": "item_peteca",
+					"word_text": "PETECA"
+				},
+				{
+					"audio_file": "res://assets/audio/words/marionete.wav",
+					"group_label": "Brinquedos",
+					"image_file": "res://assets/images/items/marionete.jpg",
+					"option_words_group_1": [
+						"item_hipopotamo",
+						"item_dinamite",
+						"item_helicoptero"
+					],
+					"option_words_group_2": [
+						"item_dado",
+						"item_pipa",
+						"item_peteca"
+					],
+					"option_words_group_3": [
+						"item_calculadora",
+						"item_laboratorio",
+						"item_escadaria"
+					],
+					"phrase_flag": false,
+					"syllable_group": 3,
+					"syllable_list": [
+						"ma",
+						"ri",
+						"o",
+						"ne",
+						"te"
+					],
+					"word_code": "item_marionete",
+					"word_text": "MARIONETE"
+				}
+			]
+		},
+		{
+			"group_code": "transportes",
+			"group_label": "Transportes",
+			"words": [
+				{
+					"audio_file": "res://assets/audio/words/trem.wav",
+					"group_label": "Transportes",
+					"image_file": "res://assets/images/items/trem.jpg",
+					"option_words_group_1": [
+						"item_pa",
+						"item_boi",
+						"item_bola"
+					],
+					"option_words_group_2": [
+						"item_motocicleta",
+						"item_helicoptero",
+						"item_bicicleta"
+					],
+					"option_words_group_3": [
+						"item_pao",
+						"item_cao",
+						"item_sol"
+					],
+					"phrase_flag": false,
+					"syllable_group": 1,
+					"syllable_list": [
+						"trem"
+					],
+					"word_code": "item_trem",
+					"word_text": "TREM"
+				},
+				{
+					"audio_file": "res://assets/audio/words/onibus.wav",
+					"group_label": "Transportes",
+					"image_file": "res://assets/images/items/onibus.jpg",
+					"option_words_group_1": [
+						"item_borboleta",
+						"item_crocodilo",
+						"item_tartaruga"
+					],
+					"option_words_group_2": [
+						"item_helicoptero",
+						"item_trem",
+						"item_caminhao"
+					],
+					"option_words_group_3": [
+						"item_coelho",
+						"item_girafa",
+						"item_formiga"
+					],
+					"phrase_flag": false,
+					"syllable_group": 2,
+					"syllable_list": [
+						"ô",
+						"ni",
+						"bus"
+					],
+					"word_code": "item_onibus",
+					"word_text": "ÔNIBUS"
+				},
+				{
+					"audio_file": "res://assets/audio/words/caminhao.wav",
+					"group_label": "Transportes",
+					"image_file": "res://assets/images/items/caminhao.jpg",
+					"option_words_group_1": [
+						"item_crocodilo",
+						"item_peteca",
+						"item_golfinho"
+					],
+					"option_words_group_2": [
+						"item_helicoptero",
+						"item_bicicleta",
+						"item_motocicleta"
+					],
+					"option_words_group_3": [
+						"item_coelho",
+						"item_girafa",
+						"item_formiga"
+					],
+					"phrase_flag": false,
+					"syllable_group": 2,
+					"syllable_list": [
+						"ca",
+						"mi",
+						"nhão"
+					],
+					"word_code": "item_caminhao",
+					"word_text": "CAMINHÃO"
+				},
+				{
+					"audio_file": "res://assets/audio/words/bicicleta.wav",
+					"group_label": "Transportes",
+					"image_file": "res://assets/images/items/bicicleta.jpg",
+					"option_words_group_1": [
+						"item_cavalo",
+						"item_cobertores",
+						"item_crocodilo"
+					],
+					"option_words_group_2": [
+						"item_trem",
+						"item_onibus",
+						"item_motocicleta"
+					],
+					"option_words_group_3": [
+						"item_elefante",
+						"item_borboleta",
+						"item_tartaruga"
+					],
+					"phrase_flag": false,
+					"syllable_group": 2,
+					"syllable_list": [
+						"bi",
+						"ci",
+						"cle",
+						"ta"
+					],
+					"word_code": "item_bicicleta",
+					"word_text": "BICICLETA"
+				},
+				{
+					"audio_file": "res://assets/audio/words/helicoptero.wav",
+					"group_label": "Transportes",
+					"image_file": "res://assets/images/items/helicoptero.jpg",
+					"option_words_group_1": [
+						"item_enfermeira",
+						"item_escadaria",
+						"item_dinamite"
+					],
+					"option_words_group_2": [
+						"item_trem",
+						"item_motocicleta",
+						"item_caminhao"
+					],
+					"option_words_group_3": [
+						"item_calculadora",
+						"item_laboratorio",
+						"item_escadaria"
+					],
+					"phrase_flag": false,
+					"syllable_group": 3,
+					"syllable_list": [
+						"he",
+						"li",
+						"cóp",
+						"te",
+						"ro"
+					],
+					"word_code": "item_helicoptero",
+					"word_text": "HELICÓPTERO"
+				},
+				{
+					"audio_file": "res://assets/audio/words/motocicleta.wav",
+					"group_label": "Transportes",
+					"image_file": "res://assets/images/items/motocicleta.jpg",
+					"option_words_group_1": [
+						"item_escadaria",
+						"item_jabuticaba",
+						"item_melancia"
+					],
+					"option_words_group_2": [
+						"item_trem",
+						"item_onibus",
+						"item_caminhao"
+					],
+					"option_words_group_3": [
+						"item_calculadora",
+						"item_laboratorio",
+						"item_escadaria"
+					],
+					"phrase_flag": false,
+					"syllable_group": 3,
+					"syllable_list": [
+						"mo",
+						"to",
+						"ci",
+						"cle",
+						"ta"
+					],
+					"word_code": "item_motocicleta",
+					"word_text": "MOTOCICLETA"
+				}
+			]
+		},
+		{
+			"group_code": "casa_objetos",
+			"group_label": "Casa e Objetos",
+			"words": [
+				{
+					"audio_file": "res://assets/audio/words/pa.wav",
+					"group_label": "Casa e Objetos",
+					"image_file": "res://assets/images/items/pa.jpg",
+					"option_words_group_1": [
+						"item_mao",
+						"item_pato",
+						"item_bolo"
+					],
+					"option_words_group_2": [
+						"item_liquidificador",
+						"item_travesseiro",
+						"item_geladeira"
+					],
+					"option_words_group_3": [
+						"item_pao",
+						"item_cao",
+						"item_sol"
+					],
+					"phrase_flag": false,
+					"syllable_group": 1,
+					"syllable_list": [
+						"pá"
+					],
+					"word_code": "item_pa",
+					"word_text": "PÁ"
+				},
+				{
+					"audio_file": "res://assets/audio/words/no.wav",
+					"group_label": "Casa e Objetos",
+					"image_file": "res://assets/images/items/no.jpg",
+					"option_words_group_1": [
+						"item_mao",
+						"item_uva",
+						"item_sapo"
+					],
+					"option_words_group_2": [
+						"item_pa",
+						"item_cobertores",
+						"item_computador"
+					],
+					"option_words_group_3": [
+						"item_pao",
+						"item_cao",
+						"item_sol"
+					],
+					"phrase_flag": false,
+					"syllable_group": 1,
+					"syllable_list": [
+						"nó"
+					],
+					"word_code": "item_no",
+					"word_text": "NÓ"
+				},
+				{
+					"audio_file": "res://assets/audio/words/geladeira.wav",
+					"group_label": "Casa e Objetos",
+					"image_file": "res://assets/images/items/geladeira.jpg",
+					"option_words_group_1": [
+						"item_cenoura",
+						"item_girafa",
+						"item_coelho"
+					],
+					"option_words_group_2": [
+						"item_telefone",
+						"item_camiseta",
+						"item_no"
+					],
+					"option_words_group_3": [
+						"item_elefante",
+						"item_borboleta",
+						"item_tartaruga"
+					],
+					"phrase_flag": false,
+					"syllable_group": 2,
+					"syllable_list": [
+						"ge",
+						"la",
+						"dei",
+						"ra"
+					],
+					"word_code": "item_geladeira",
+					"word_text": "GELADEIRA"
+				},
+				{
+					"audio_file": "res://assets/audio/words/computador.wav",
+					"group_label": "Casa e Objetos",
+					"image_file": "res://assets/images/items/computador.jpg",
+					"option_words_group_1": [
+						"item_boneca",
+						"item_formiga",
+						"item_abobora"
+					],
+					"option_words_group_2": [
+						"item_cobertores",
+						"item_travesseiro",
+						"item_liquidificador"
+					],
+					"option_words_group_3": [
+						"item_elefante",
+						"item_borboleta",
+						"item_tartaruga"
+					],
+					"phrase_flag": false,
+					"syllable_group": 2,
+					"syllable_list": [
+						"com",
+						"pu",
+						"ta",
+						"dor"
+					],
+					"word_code": "item_computador",
+					"word_text": "COMPUTADOR"
+				},
+				{
+					"audio_file": "res://assets/audio/words/telefone.wav",
+					"group_label": "Casa e Objetos",
+					"image_file": "res://assets/images/items/telefone.jpg",
+					"option_words_group_1": [
+						"item_golfinho",
+						"item_abobora",
+						"item_caminhao"
+					],
+					"option_words_group_2": [
+						"item_cobertores",
+						"item_travesseiro",
+						"item_pa"
+					],
+					"option_words_group_3": [
+						"item_elefante",
+						"item_borboleta",
+						"item_tartaruga"
+					],
+					"phrase_flag": false,
+					"syllable_group": 2,
+					"syllable_list": [
+						"te",
+						"le",
+						"fo",
+						"ne"
+					],
+					"word_code": "item_telefone",
+					"word_text": "TELEFONE"
+				},
+				{
+					"audio_file": "res://assets/audio/words/camiseta.wav",
+					"group_label": "Casa e Objetos",
+					"image_file": "res://assets/images/items/camiseta.jpg",
+					"option_words_group_1": [
+						"item_formiga",
+						"item_iogurte",
+						"item_cigarra"
+					],
+					"option_words_group_2": [
+						"item_calculadora",
+						"item_cobertores",
+						"item_telefone"
+					],
+					"option_words_group_3": [
+						"item_elefante",
+						"item_borboleta",
+						"item_tartaruga"
+					],
+					"phrase_flag": false,
+					"syllable_group": 2,
+					"syllable_list": [
+						"ca",
+						"mi",
+						"se",
+						"ta"
+					],
+					"word_code": "item_camiseta",
+					"word_text": "CAMISETA"
+				},
+				{
+					"audio_file": "res://assets/audio/words/travesseiro.wav",
+					"group_label": "Casa e Objetos",
+					"image_file": "res://assets/images/items/travesseiro.jpg",
+					"option_words_group_1": [
+						"item_iogurte",
+						"item_caminhao",
+						"item_espinafre"
+					],
+					"option_words_group_2": [
+						"item_no",
+						"item_pa",
+						"item_liquidificador"
+					],
+					"option_words_group_3": [
+						"item_elefante",
+						"item_borboleta",
+						"item_tartaruga"
+					],
+					"phrase_flag": false,
+					"syllable_group": 2,
+					"syllable_list": [
+						"tra",
+						"ves",
+						"sei",
+						"ro"
+					],
+					"word_code": "item_travesseiro",
+					"word_text": "TRAVESSEIRO"
+				},
+				{
+					"audio_file": "res://assets/audio/words/cobertores.wav",
+					"group_label": "Casa e Objetos",
+					"image_file": "res://assets/images/items/cobertores.jpg",
+					"option_words_group_1": [
+						"item_onibus",
+						"item_cavalo",
+						"item_macaco"
+					],
+					"option_words_group_2": [
+						"item_geladeira",
+						"item_dinamite",
+						"item_travesseiro"
+					],
+					"option_words_group_3": [
+						"item_elefante",
+						"item_borboleta",
+						"item_tartaruga"
+					],
+					"phrase_flag": false,
+					"syllable_group": 2,
+					"syllable_list": [
+						"co",
+						"ber",
+						"to",
+						"res"
+					],
+					"word_code": "item_cobertores",
+					"word_text": "COBERTORES"
+				},
+				{
+					"audio_file": "res://assets/audio/words/calculadora.wav",
+					"group_label": "Casa e Objetos",
+					"image_file": "res://assets/images/items/calculadora.jpg",
+					"option_words_group_1": [
+						"item_universidade",
+						"item_jabuticaba",
+						"item_melancia"
+					],
+					"option_words_group_2": [
+						"item_cobertores",
+						"item_no",
+						"item_dinamite"
+					],
+					"option_words_group_3": [
+						"item_laboratorio",
+						"item_escadaria",
+						"item_marionete"
+					],
+					"phrase_flag": false,
+					"syllable_group": 3,
+					"syllable_list": [
+						"cal",
+						"cu",
+						"la",
+						"do",
+						"ra"
+					],
+					"word_code": "item_calculadora",
+					"word_text": "CALCULADORA"
+				},
+				{
+					"audio_file": "res://assets/audio/words/dinamite.wav",
+					"group_label": "Casa e Objetos",
+					"image_file": "res://assets/images/items/dinamite.jpg",
+					"option_words_group_1": [
+						"item_universidade",
+						"item_enfermeira",
+						"item_laboratorio"
+					],
+					"option_words_group_2": [
+						"item_telefone",
+						"item_no",
+						"item_travesseiro"
+					],
+					"option_words_group_3": [
+						"item_melancia",
+						"item_pistoleiro",
+						"item_enfermeira"
+					],
+					"phrase_flag": false,
+					"syllable_group": 3,
+					"syllable_list": [
+						"di",
+						"na",
+						"mi",
+						"te"
+					],
+					"word_code": "item_dinamite",
+					"word_text": "DINAMITE"
+				},
+				{
+					"audio_file": "res://assets/audio/words/liquidificador.wav",
+					"group_label": "Casa e Objetos",
+					"image_file": "res://assets/images/items/liquidificador.jpg",
+					"option_words_group_1": [
+						"item_helicoptero",
+						"item_escadaria",
+						"item_rinoceronte"
+					],
+					"option_words_group_2": [
+						"item_calculadora",
+						"item_geladeira",
+						"item_cobertores"
+					],
+					"option_words_group_3": [
+						"item_universidade",
+						"item_laboratorio",
+						"item_calculadora"
+					],
+					"phrase_flag": false,
+					"syllable_group": 3,
+					"syllable_list": [
+						"li",
+						"qui",
+						"di",
+						"fi",
+						"ca",
+						"dor"
+					],
+					"word_code": "item_liquidificador",
+					"word_text": "LIQUIDIFICADOR"
+				}
+			]
+		},
+		{
+			"group_code": "lugares",
+			"group_label": "Lugares",
+			"words": [
+				{
+					"audio_file": "res://assets/audio/words/universidade.wav",
+					"group_label": "Lugares",
+					"image_file": "res://assets/images/items/universidade.jpg",
+					"option_words_group_1": [
+						"item_hipopotamo",
+						"item_motocicleta",
+						"item_calculadora"
+					],
+					"option_words_group_2": [
+						"item_escadaria",
+						"item_supermercado",
+						"item_laboratorio"
+					],
+					"option_words_group_3": [
+						"item_liquidificador",
+						"item_calculadora",
+						"item_laboratorio"
+					],
+					"phrase_flag": false,
+					"syllable_group": 3,
+					"syllable_list": [
+						"u",
+						"ni",
+						"ver",
+						"si",
+						"da",
+						"de"
+					],
+					"word_code": "item_universidade",
+					"word_text": "UNIVERSIDADE"
+				},
+				{
+					"audio_file": "res://assets/audio/words/laboratorio.wav",
+					"group_label": "Lugares",
+					"image_file": "res://assets/images/items/laboratorio.jpg",
+					"option_words_group_1": [
+						"item_pistoleiro",
+						"item_helicoptero",
+						"item_motocicleta"
+					],
+					"option_words_group_2": [
+						"item_supermercado",
+						"item_universidade",
+						"item_escadaria"
+					],
+					"option_words_group_3": [
+						"item_calculadora",
+						"item_escadaria",
+						"item_marionete"
+					],
+					"phrase_flag": false,
+					"syllable_group": 3,
+					"syllable_list": [
+						"la",
+						"bo",
+						"ra",
+						"tó",
+						"rio"
+					],
+					"word_code": "item_laboratorio",
+					"word_text": "LABORATÓRIO"
+				},
+				{
+					"audio_file": "res://assets/audio/words/escadaria.wav",
+					"group_label": "Lugares",
+					"image_file": "res://assets/images/items/escadaria.jpg",
+					"option_words_group_1": [
+						"item_rinoceronte",
+						"item_dinamite",
+						"item_melancia"
+					],
+					"option_words_group_2": [
+						"item_laboratorio",
+						"item_universidade",
+						"item_supermercado"
+					],
+					"option_words_group_3": [
+						"item_calculadora",
+						"item_laboratorio",
+						"item_marionete"
+					],
+					"phrase_flag": false,
+					"syllable_group": 3,
+					"syllable_list": [
+						"es",
+						"ca",
+						"da",
+						"ri",
+						"a"
+					],
+					"word_code": "item_escadaria",
+					"word_text": "ESCADARIA"
+				},
+				{
+					"audio_file": "res://assets/audio/words/supermercado.wav",
+					"group_label": "Lugares",
+					"image_file": "res://assets/images/items/supermercado.jpg",
+					"option_words_group_1": [
+						"item_calculadora",
+						"item_jabuticaba",
+						"item_liquidificador"
+					],
+					"option_words_group_2": [
+						"item_escadaria",
+						"item_universidade",
+						"item_laboratorio"
+					],
+					"option_words_group_3": [
+						"item_calculadora",
+						"item_laboratorio",
+						"item_escadaria"
+					],
+					"phrase_flag": false,
+					"syllable_group": 3,
+					"syllable_list": [
+						"su",
+						"per",
+						"me",
+						"r",
+						"ca",
+						"do"
+					],
+					"word_code": "item_supermercado",
+					"word_text": "SUPERMERCADO"
+				}
+			]
+		},
+		{
+			"group_code": "pessoas",
+			"group_label": "Pessoas",
+			"words": [
+				{
+					"audio_file": "res://assets/audio/words/rei.wav",
+					"group_label": "Pessoas",
+					"image_file": "res://assets/images/items/rei.jpg",
+					"option_words_group_1": [
+						"item_dado",
+						"item_galo",
+						"item_pipa"
+					],
+					"option_words_group_2": [
+						"item_carpinteiro",
+						"item_enfermeira",
+						"item_pistoleiro"
+					],
+					"option_words_group_3": [
+						"item_pao",
+						"item_cao",
+						"item_sol"
+					],
+					"phrase_flag": false,
+					"syllable_group": 1,
+					"syllable_list": [
+						"rei"
+					],
+					"word_code": "item_rei",
+					"word_text": "REI"
+				},
+				{
+					"audio_file": "res://assets/audio/words/pistoleiro.wav",
+					"group_label": "Pessoas",
+					"image_file": "res://assets/images/items/pistoleiro.jpg",
+					"option_words_group_1": [
+						"item_marionete",
+						"item_hipopotamo",
+						"item_melancia"
+					],
+					"option_words_group_2": [
+						"item_enfermeira",
+						"item_carpinteiro",
+						"item_rei"
+					],
+					"option_words_group_3": [
+						"item_dinamite",
+						"item_melancia",
+						"item_enfermeira"
+					],
+					"phrase_flag": false,
+					"syllable_group": 3,
+					"syllable_list": [
+						"pis",
+						"to",
+						"lei",
+						"ro"
+					],
+					"word_code": "item_pistoleiro",
+					"word_text": "PISTOLEIRO"
+				},
+				{
+					"audio_file": "res://assets/audio/words/enfermeira.wav",
+					"group_label": "Pessoas",
+					"image_file": "res://assets/images/items/enfermeira.jpg",
+					"option_words_group_1": [
+						"item_universidade",
+						"item_marionete",
+						"item_calculadora"
+					],
+					"option_words_group_2": [
+						"item_carpinteiro",
+						"item_pistoleiro",
+						"item_rei"
+					],
+					"option_words_group_3": [
+						"item_dinamite",
+						"item_melancia",
+						"item_pistoleiro"
+					],
+					"phrase_flag": false,
+					"syllable_group": 3,
+					"syllable_list": [
+						"en",
+						"fer",
+						"mei",
+						"ra"
+					],
+					"word_code": "item_enfermeira",
+					"word_text": "ENFERMEIRA"
+				},
+				{
+					"audio_file": "res://assets/audio/words/carpinteiro.wav",
+					"group_label": "Pessoas",
+					"image_file": "res://assets/images/items/carpinteiro.jpg",
+					"option_words_group_1": [
+						"item_laboratorio",
+						"item_calculadora",
+						"item_supermercado"
+					],
+					"option_words_group_2": [
+						"item_enfermeira",
+						"item_pistoleiro",
+						"item_rei"
+					],
+					"option_words_group_3": [
+						"item_dinamite",
+						"item_melancia",
+						"item_pistoleiro"
+					],
+					"phrase_flag": false,
+					"syllable_group": 3,
+					"syllable_list": [
+						"car",
+						"pin",
+						"tei",
+						"ro"
+					],
+					"word_code": "item_carpinteiro",
+					"word_text": "CARPINTEIRO"
+				}
+			]
+		},
+		{
+			"group_code": "frases",
+			"group_label": "Frases",
+			"words": [
+				{
+					"audio_file": "res://assets/audio/words/passaro_voando.wav",
+					"group_label": "Frases",
+					"image_file": "res://assets/images/items/passaro_voando.jpg",
+					"option_words_group_1": [
+						"item_sol_ceu",
+						"item_flor_amarela",
+						"item_arvore_verde"
+					],
+					"option_words_group_2": [
+						"item_livro_aberto",
+						"item_bola_vermelha",
+						"item_pao_quente"
+					],
+					"option_words_group_3": [
+						"item_ceu_azul",
+						"item_pao_quente",
+						"item_agua_limpa"
+					],
+					"phrase_flag": true,
+					"syllable_group": 3,
+					"syllable_list": [],
+					"word_code": "item_passaro_voando",
+					"word_text": "O PÁSSARO ESTÁ VOANDO NO CÉU"
+				},
+				{
+					"audio_file": "res://assets/audio/words/bola_vermelha.wav",
+					"group_label": "Frases",
+					"image_file": "res://assets/images/items/bola_vermelha.jpg",
+					"option_words_group_1": [
+						"item_casa_colorida",
+						"item_pao_quente",
+						"item_livro_aberto"
+					],
+					"option_words_group_2": [
+						"item_arvore_verde",
+						"item_sol_ceu",
+						"item_ceu_azul"
+					],
+					"option_words_group_3": [
+						"item_livro_aberto",
+						"item_flor_amarela",
+						"item_arvore_verde"
+					],
+					"phrase_flag": true,
+					"syllable_group": 3,
+					"syllable_list": [],
+					"word_code": "item_bola_vermelha",
+					"word_text": "A BOLA VERMELHA ESTÁ NA GRAMA"
+				},
+				{
+					"audio_file": "res://assets/audio/words/pao_quente.wav",
+					"group_label": "Frases",
+					"image_file": "res://assets/images/items/pao_quente.jpg",
+					"option_words_group_1": [
+						"item_bola_vermelha",
+						"item_ceu_azul",
+						"item_banana_amarela"
+					],
+					"option_words_group_2": [
+						"item_flor_amarela",
+						"item_livro_aberto",
+						"item_bola_vermelha"
+					],
+					"option_words_group_3": [
+						"item_arvore_verde",
+						"item_sapato_novo",
+						"item_casa_colorida"
+					],
+					"phrase_flag": true,
+					"syllable_group": 3,
+					"syllable_list": [],
+					"word_code": "item_pao_quente",
+					"word_text": "O PÃO ESTÁ QUENTE NA CESTA"
+				},
+				{
+					"audio_file": "res://assets/audio/words/flor_amarela.wav",
+					"group_label": "Frases",
+					"image_file": "res://assets/images/items/flor_amarela.jpg",
+					"option_words_group_1": [
+						"item_agua_limpa",
+						"item_cao_parque",
+						"item_peixe_mar"
+					],
+					"option_words_group_2": [
+						"item_agua_limpa",
+						"item_sapato_novo",
+						"item_cao_parque"
+					],
+					"option_words_group_3": [
+						"item_passaro_voando",
+						"item_ceu_azul",
+						"item_peixe_mar"
+					],
+					"phrase_flag": true,
+					"syllable_group": 3,
+					"syllable_list": [],
+					"word_code": "item_flor_amarela",
+					"word_text": "A FLOR AMARELA CRESCE NO JARDIM"
+				},
+				{
+					"audio_file": "res://assets/audio/words/arvore_verde.wav",
+					"group_label": "Frases",
+					"image_file": "res://assets/images/items/arvore_verde.jpg",
+					"option_words_group_1": [
+						"item_carro_na_rua",
+						"item_passaro_voando",
+						"item_livro_aberto"
+					],
+					"option_words_group_2": [
+						"item_passaro_voando",
+						"item_agua_limpa",
+						"item_cao_parque"
+					],
+					"option_words_group_3": [
+						"item_peixe_mar",
+						"item_sol_ceu",
+						"item_sapato_novo"
+					],
+					"phrase_flag": true,
+					"syllable_group": 3,
+					"syllable_list": [],
+					"word_code": "item_arvore_verde",
+					"word_text": "A ÁRVORE É VERDE"
+				},
+				{
+					"audio_file": "res://assets/audio/words/ceu_azul.wav",
+					"group_label": "Frases",
+					"image_file": "res://assets/images/items/ceu_azul.jpg",
+					"option_words_group_1": [
+						"item_mesa_posta",
+						"item_agua_limpa",
+						"item_sapato_novo"
+					],
+					"option_words_group_2": [
+						"item_sapato_novo",
+						"item_carro_na_rua",
+						"item_pao_quente"
+					],
+					"option_words_group_3": [
+						"item_cao_parque",
+						"item_gato_leite",
+						"item_flor_amarela"
+					],
+					"phrase_flag": true,
+					"syllable_group": 3,
+					"syllable_list": [],
+					"word_code": "item_ceu_azul",
+					"word_text": "O CÉU É AZUL"
+				},
+				{
+					"audio_file": "res://assets/audio/words/agua_limpa.wav",
+					"group_label": "Frases",
+					"image_file": "res://assets/images/items/agua_limpa.jpg",
+					"option_words_group_1": [
+						"item_cao_parque",
+						"item_mesa_posta",
+						"item_sapato_novo"
+					],
+					"option_words_group_2": [
+						"item_flor_amarela",
+						"item_peixe_mar",
+						"item_casa_colorida"
+					],
+					"option_words_group_3": [
+						"item_bola_vermelha",
+						"item_mesa_posta",
+						"item_passaro_voando"
+					],
+					"phrase_flag": true,
+					"syllable_group": 3,
+					"syllable_list": [],
+					"word_code": "item_agua_limpa",
+					"word_text": "A ÁGUA LIMPA CORRE NO RIO"
+				},
+				{
+					"audio_file": "res://assets/audio/words/carro_na_rua.wav",
+					"group_label": "Frases",
+					"image_file": "res://assets/images/items/carro_na_rua.jpg",
+					"option_words_group_1": [
+						"item_agua_limpa",
+						"item_bola_vermelha",
+						"item_pao_quente"
+					],
+					"option_words_group_2": [
+						"item_passaro_voando",
+						"item_livro_aberto",
+						"item_banana_amarela"
+					],
+					"option_words_group_3": [
+						"item_pao_quente",
+						"item_ceu_azul",
+						"item_agua_limpa"
+					],
+					"phrase_flag": true,
+					"syllable_group": 3,
+					"syllable_list": [],
+					"word_code": "item_carro_na_rua",
+					"word_text": "O CARRO ESTÁ NA RUA"
+				},
+				{
+					"audio_file": "res://assets/audio/words/casa_colorida.wav",
+					"group_label": "Frases",
+					"image_file": "res://assets/images/items/casa_colorida.jpg",
+					"option_words_group_1": [
+						"item_livro_aberto",
+						"item_flor_amarela",
+						"item_carro_na_rua"
+					],
+					"option_words_group_2": [
+						"item_ceu_azul",
+						"item_arvore_verde",
+						"item_pao_quente"
+					],
+					"option_words_group_3": [
+						"item_peixe_mar",
+						"item_arvore_verde",
+						"item_mesa_posta"
+					],
+					"phrase_flag": true,
+					"syllable_group": 3,
+					"syllable_list": [],
+					"word_code": "item_casa_colorida",
+					"word_text": "A CASA É COLORIDA"
+				},
+				{
+					"audio_file": "res://assets/audio/words/mesa_posta.wav",
+					"group_label": "Frases",
+					"image_file": "res://assets/images/items/mesa_posta.jpg",
+					"option_words_group_1": [
+						"item_banana_amarela",
+						"item_casa_colorida",
+						"item_sol_ceu"
+					],
+					"option_words_group_2": [
+						"item_arvore_verde",
+						"item_peixe_mar",
+						"item_ceu_azul"
+					],
+					"option_words_group_3": [
+						"item_livro_aberto",
+						"item_casa_colorida",
+						"item_carro_na_rua"
+					],
+					"phrase_flag": true,
+					"syllable_group": 3,
+					"syllable_list": [],
+					"word_code": "item_mesa_posta",
+					"word_text": "A MESA ESTÁ POSTA PARA O ALMOÇO"
+				},
+				{
+					"audio_file": "res://assets/audio/words/livro_aberto.wav",
+					"group_label": "Frases",
+					"image_file": "res://assets/images/items/livro_aberto.jpg",
+					"option_words_group_1": [
+						"item_casa_colorida",
+						"item_mesa_posta",
+						"item_pao_quente"
+					],
+					"option_words_group_2": [
+						"item_bola_vermelha",
+						"item_casa_colorida",
+						"item_carro_na_rua"
+					],
+					"option_words_group_3": [
+						"item_bola_vermelha",
+						"item_mesa_posta",
+						"item_pao_quente"
+					],
+					"phrase_flag": true,
+					"syllable_group": 3,
+					"syllable_list": [],
+					"word_code": "item_livro_aberto",
+					"word_text": "O LIVRO ABERTO TEM FIGURAS"
+				},
+				{
+					"audio_file": "res://assets/audio/words/sapato_novo.wav",
+					"group_label": "Frases",
+					"image_file": "res://assets/images/items/sapato_novo.jpg",
+					"option_words_group_1": [
+						"item_carro_na_rua",
+						"item_peixe_mar",
+						"item_agua_limpa"
+					],
+					"option_words_group_2": [
+						"item_mesa_posta",
+						"item_pao_quente",
+						"item_banana_amarela"
+					],
+					"option_words_group_3": [
+						"item_mesa_posta",
+						"item_agua_limpa",
+						"item_flor_amarela"
+					],
+					"phrase_flag": true,
+					"syllable_group": 3,
+					"syllable_list": [],
+					"word_code": "item_sapato_novo",
+					"word_text": "O SAPATO É NOVO"
+				},
+				{
+					"audio_file": "res://assets/audio/words/gato_leite.wav",
+					"group_label": "Frases",
+					"image_file": "res://assets/images/items/gato_leite.jpg",
+					"option_words_group_1": [
+						"item_livro_aberto",
+						"item_agua_limpa",
+						"item_ceu_azul"
+					],
+					"option_words_group_2": [
+						"item_casa_colorida",
+						"item_cao_parque",
+						"item_banana_amarela"
+					],
+					"option_words_group_3": [
+						"item_carro_na_rua",
+						"item_mesa_posta",
+						"item_sapato_novo"
+					],
+					"phrase_flag": true,
+					"syllable_group": 3,
+					"syllable_list": [],
+					"word_code": "item_gato_leite",
+					"word_text": "O GATO BEBE LEITE NO PIRES"
+				},
+				{
+					"audio_file": "res://assets/audio/words/peixe_mar.wav",
+					"group_label": "Frases",
+					"image_file": "res://assets/images/items/peixe_mar.jpg",
+					"option_words_group_1": [
+						"item_ceu_azul",
+						"item_carro_na_rua",
+						"item_bola_vermelha"
+					],
+					"option_words_group_2": [
+						"item_banana_amarela",
+						"item_sol_ceu",
+						"item_agua_limpa"
+					],
+					"option_words_group_3": [
+						"item_bola_vermelha",
+						"item_sol_ceu",
+						"item_banana_amarela"
+					],
+					"phrase_flag": true,
+					"syllable_group": 3,
+					"syllable_list": [],
+					"word_code": "item_peixe_mar",
+					"word_text": "O PEIXE NADA NO MAR"
+				},
+				{
+					"audio_file": "res://assets/audio/words/banana_amarela.wav",
+					"group_label": "Frases",
+					"image_file": "res://assets/images/items/banana_amarela.jpg",
+					"option_words_group_1": [
+						"item_ceu_azul",
+						"item_casa_colorida",
+						"item_mesa_posta"
+					],
+					"option_words_group_2": [
+						"item_cao_parque",
+						"item_sol_ceu",
+						"item_arvore_verde"
+					],
+					"option_words_group_3": [
+						"item_casa_colorida",
+						"item_pao_quente",
+						"item_mesa_posta"
+					],
+					"phrase_flag": true,
+					"syllable_group": 3,
+					"syllable_list": [],
+					"word_code": "item_banana_amarela",
+					"word_text": "A BANANA É AMARELA"
+				},
+				{
+					"audio_file": "res://assets/audio/words/cao_parque.wav",
+					"group_label": "Frases",
+					"image_file": "res://assets/images/items/cao_parque.jpg",
+					"option_words_group_1": [
+						"item_livro_aberto",
+						"item_arvore_verde",
+						"item_passaro_voando"
+					],
+					"option_words_group_2": [
+						"item_casa_colorida",
+						"item_carro_na_rua",
+						"item_banana_amarela"
+					],
+					"option_words_group_3": [
+						"item_ceu_azul",
+						"item_gato_leite",
+						"item_banana_amarela"
+					],
+					"phrase_flag": true,
+					"syllable_group": 3,
+					"syllable_list": [],
+					"word_code": "item_cao_parque",
+					"word_text": "O CÃO CORRE NO PARQUE"
+				},
+				{
+					"audio_file": "res://assets/audio/words/sol_ceu.wav",
+					"group_label": "Frases",
+					"image_file": "res://assets/images/items/sol_ceu.jpg",
+					"option_words_group_1": [
+						"item_carro_na_rua",
+						"item_casa_colorida",
+						"item_livro_aberto"
+					],
+					"option_words_group_2": [
+						"item_mesa_posta",
+						"item_arvore_verde",
+						"item_sapato_novo"
+					],
+					"option_words_group_3": [
+						"item_arvore_verde",
+						"item_mesa_posta",
+						"item_banana_amarela"
+					],
+					"phrase_flag": true,
+					"syllable_group": 3,
+					"syllable_list": [],
+					"word_code": "item_sol_ceu",
+					"word_text": "O SOL ESTÁ NO CÉU"
+				}
+			]
+		}
+	]
+}

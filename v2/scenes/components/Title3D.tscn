@@ -1,0 +1,69 @@
+[gd_scene load_steps=5 format=3]
+
+[ext_resource type="Script" path="res://scenes/components/Title3DController.gd" id="1_script"]
+
+[sub_resource type="Environment" id="Environment_3d"]
+background_mode = 0
+ambient_light_source = 2
+ambient_light_color = Color(0.95, 0.98, 1.0, 1.0)
+ambient_light_energy = 0.85
+
+[sub_resource type="StandardMaterial3D" id="Material_star"]
+albedo_color = Color(1, 0.85, 0.25, 1)
+metallic = 0.15
+roughness = 0.25
+
+[sub_resource type="StandardMaterial3D" id="Material_sun"]
+albedo_color = Color(1, 0.65, 0.15, 1)
+roughness = 0.3
+
+[node name="Title3D" type="SubViewportContainer"]
+custom_minimum_size = Vector2(880, 270)
+offset_right = 880.0
+offset_bottom = 270.0
+size_flags_horizontal = 4
+mouse_filter = 2
+stretch = true
+
+[node name="SubViewport" type="SubViewport" parent="."]
+transparent_bg = true
+handle_input_locally = false
+size = Vector2i(880, 270)
+render_target_update_mode = 4
+
+[node name="SceneRoot" type="Node3D" parent="SubViewport"]
+script = ExtResource("1_script")
+
+[node name="Camera3D" type="Camera3D" parent="SubViewport/SceneRoot"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.4, 4.8)
+projection = 0
+fov = 42.0
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="SubViewport/SceneRoot"]
+transform = Transform3D(0.866, -0.25, 0.433, 0, 0.866, 0.5, -0.5, -0.433, 0.75, 2, 3, 3)
+light_color = Color(1, 0.98, 0.92, 1)
+light_energy = 1.1
+
+[node name="FillLight3D" type="DirectionalLight3D" parent="SubViewport/SceneRoot"]
+transform = Transform3D(0.866, 0.25, -0.433, 0, 0.866, 0.5, 0.5, -0.433, 0.75, -2, 2, 2)
+light_color = Color(0.75, 0.92, 1, 1)
+light_energy = 0.6
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="SubViewport/SceneRoot"]
+environment = SubResource("Environment_3d")
+
+[node name="LettersContainer" type="Node3D" parent="SubViewport/SceneRoot"]
+
+[node name="Adornments" type="Node3D" parent="SubViewport/SceneRoot"]
+
+[node name="Star" type="CSGBox3D" parent="SubViewport/SceneRoot/Adornments"]
+transform = Transform3D(0.866, 0, 0.5, 0, 1, 0, -0.5, 0, 0.866, -0.15, 0.45, 0.2)
+size = Vector3(0.28, 0.28, 0.12)
+material = SubResource("Material_star")
+
+[node name="Sun" type="CSGCylinder3D" parent="SubViewport/SceneRoot/Adornments"]
+transform = Transform3D(1, 0, 0, 0, 0.087, 0.996, 0, -0.996, 0.087, -2.4, 0.65, 0.1)
+radius = 0.22
+height = 0.08
+sides = 12
+material = SubResource("Material_sun")

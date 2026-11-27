@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 100">
+  <!-- Carta 1 (esquerda, inclinada) -->
+  <g transform="rotate(-14 35 55)">
+    <rect x="15" y="15" width="40" height="58" rx="8" fill="#E8F8FF" stroke="#1B4F72" stroke-width="4"/>
+    <text x="35" y="52" font-family="sans-serif" font-weight="900" font-size="24" fill="#1B4F72" text-anchor="middle">1</text>
+  </g>
+  <!-- Carta 3 (direita, inclinada) -->
+  <g transform="rotate(14 85 55)">
+    <rect x="65" y="15" width="40" height="58" rx="8" fill="#E8F8FF" stroke="#1B4F72" stroke-width="4"/>
+    <text x="85" y="52" font-family="sans-serif" font-weight="900" font-size="24" fill="#1B4F72" text-anchor="middle">3</text>
+  </g>
+  <!-- Carta 2 (centro, destaque) -->
+  <g>
+    <rect x="40" y="10" width="40" height="60" rx="8" fill="#FFFFFF" stroke="#1B4F72" stroke-width="4.5"/>
+    <text x="60" y="48" font-family="sans-serif" font-weight="900" font-size="26" fill="#1B4F72" text-anchor="middle">2</text>
+  </g>
+</svg>

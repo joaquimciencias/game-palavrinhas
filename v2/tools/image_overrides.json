@@ -1,0 +1,47 @@
+{
+  "_comment": "Fontes por palavra. prefer: auto | wikipedia | commons | skip. queries: termo usado no Commons. skip: mantem o placeholder .svg (palavras abstratas ou sem foto adequada).",
+  "wiki_titles": {
+    "item_kiwi": "Kiwi (fruta)",
+    "item_dado": "Dado (jogo)",
+    "item_vela": "Vela (iluminação)",
+    "item_independencia": "Independência do Brasil"
+  },
+  "queries": {
+    "item_pe": "pé humano",
+    "item_mao": "mão humana",
+    "item_olho": "olho humano",
+    "item_bico": "bico de ave",
+    "item_asa": "asa de ave",
+    "item_cenoura": "cenoura",
+    "item_porta": "porta de madeira",
+    "item_flor": "flor",
+    "item_vassoura": "vassoura",
+    "item_maquina": "máquina",
+    "item_tecnologia": "tecnologia",
+    "item_matematica": "matemática",
+    "item_comunicacao": "pessoas conversando"
+  },
+  "prefer": {
+    "item_pe": "commons",
+    "item_mao": "commons",
+    "item_olho": "commons",
+    "item_bico": "commons",
+    "item_asa": "commons",
+    "item_cenoura": "commons",
+    "item_porta": "commons",
+    "item_flor": "commons",
+    "item_vassoura": "commons",
+    "item_maquina": "commons",
+    "item_tecnologia": "commons",
+    "item_matematica": "commons",
+    "item_comunicacao": "commons"
+  },
+  "skip": [
+    "item_extraordinario",
+    "item_aprendizagem",
+    "item_desenvolvimento",
+    "item_internacional",
+    "item_representacao",
+    "item_organizacao"
+  ]
+}

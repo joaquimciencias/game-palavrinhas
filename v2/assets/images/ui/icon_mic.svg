@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <!-- Cápsula do microfone -->
+  <rect x="36" y="16" width="28" height="42" rx="14" fill="#1B4F72"/>
+  <!-- Arco de suporte -->
+  <path d="M 24 42 C 24 64 76 64 76 42" fill="none" stroke="#1B4F72" stroke-width="6" stroke-linecap="round"/>
+  <!-- Haste e base -->
+  <line x1="50" y1="62" x2="50" y2="82" stroke="#1B4F72" stroke-width="6" stroke-linecap="round"/>
+  <line x1="32" y1="84" x2="68" y2="84" stroke="#1B4F72" stroke-width="7" stroke-linecap="round"/>
+</svg>
